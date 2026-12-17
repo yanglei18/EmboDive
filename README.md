@@ -1,5 +1,5 @@
 <h1 align="center">
-  <a href="https://yanglei18.github.io/EmboDive-Project/"><img src="docs/media/embodive-replay.gif" width="100%" alt="EmboDive — Real-Time Robotic Manipulation via Local Streaming Inference. A simulated arm reaches for a bowl, tests its grip and places it on a plate."></a>
+  <a href="https://yanglei18.github.io/EmboDive-Project/"><img src="docs/media/embodive-replay.gif" width="100%" alt="EmboDive: Turning a Locally Deployed LLM into a Real-Time Robot-Use Agent. A simulated arm reaches for a bowl, tests its grip and places it on a plate."></a>
 </h1>
 
 <p align="center">

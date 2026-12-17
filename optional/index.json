@@ -90,7 +90,7 @@
     },
     "README.md": {
       "input": "README.md",
-      "sha256": "412f59ff5f3e7178519aeb6a7a7667d48648cd6f5c62c627e43873d597c404da",
+      "sha256": "a4d287d5838b006d930fa90cb3b866b26b15772239e2410729ca56cfd1756569",
       "requires": []
     },
     "THIRD_PARTY_NOTICES.md": {
@@ -605,17 +605,17 @@
     },
     "README.zh-CN.md": {
       "input": "README.zh-CN.md",
-      "sha256": "3c93dd8bed750932e3972f7a56f555e0a8d6ffbd0975d1cc60fc709dd53e575b",
+      "sha256": "0d1a771c606bfa976dda19b65d0e2ee3ce2438daf636d602c7548564b56316c8",
       "requires": []
     },
     "docs/media/embodive-replay.gif": {
       "input": "docs/media/embodive-replay.gif",
-      "sha256": "186d2966b7c3de8ece40780b673028785847e04663ff1a21f458a4b3e14c4337",
+      "sha256": "c049798e0fe2b492f401a73bf97be2ed897836234cd3924d12e12e5f56768b0c",
       "requires": []
     },
     "docs/media/embodive.png": {
       "input": "docs/media/embodive.png",
-      "sha256": "70531386feb40c63fe811d07fdc93ea563fdc3d7edf5454e88c6d01770d807ef",
+      "sha256": "50aae1f68778e40be1f4613925d31e8d2f2709be720480f1ea1a1632bb577b16",
       "requires": []
     },
     "docs/media/lift.gif": {

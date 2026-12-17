@@ -1,5 +1,5 @@
 <h1 align="center">
-  <a href="https://yanglei18.github.io/EmboDive-Project/"><img src="docs/media/embodive-replay.gif" width="100%" alt="EmboDive — 基于本地流式推理的实时机器人操作。仿真机械臂抓取碗、试提并放到盘上。"></a>
+  <a href="https://yanglei18.github.io/EmboDive-Project/"><img src="docs/media/embodive-replay.gif" width="100%" alt="EmboDive: Turning a Locally Deployed LLM into a Real-Time Robot-Use Agent。仿真机械臂抓取碗、试提并放到盘上。"></a>
 </h1>
 
 <p align="center">
