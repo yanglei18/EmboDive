@@ -1,16 +1,16 @@
 <h1 align="center">
-  <a href="https://yanglei18.github.io/EmboDive-Project/"><img src="docs/media/embodive.png" width="100%" alt="EmboDive — Real-Time Robotic Manipulation via Local Streaming Inference"></a>
+  <a href="https://yanglei18.github.io/EmboDive-Project/"><img src="docs/media/embodive-replay.gif" width="100%" alt="EmboDive — Real-Time Robotic Manipulation via Local Streaming Inference. A simulated arm reaches for a bowl, tests its grip and places it on a plate."></a>
 </h1>
 
 <p align="center">
   <a href="https://yanglei18.github.io/EmboDive-Project/"><b>Project Page</b></a> &nbsp;·&nbsp;
-  <a href="https://yanglei18.github.io/EmboDive-Project/#experience"><b>Watch Demo</b></a> &nbsp;·&nbsp;
+  <a href="https://yanglei18.github.io/EmboDive-Project/assets/video/hero-bowl.mp4"><b>▶ Watch Video</b></a> &nbsp;·&nbsp;
   <a href="https://yanglei18.github.io/EmboDive-Project/#results"><b>Results</b></a> &nbsp;·&nbsp;
   Technical Report <code>Coming Soon</code> &nbsp;·&nbsp;
   <a href="README.zh-CN.md">简体中文</a>
 </p>
 
-**EmboDive** lets a robot start moving while a local language model is still planning. In the bowl task, the arm can reach above the bowl as soon as the model identifies it. The controller waits for a valid, complete plan before grasping, then checks the grip with a short lift.
+**EmboDive** lets a robot start moving while a local language model is still planning. In this [LIBERO-Pro replay](https://yanglei18.github.io/EmboDive-Project/#experience), the arm can reach above the bowl as soon as the model identifies it. The controller waits for a valid, complete plan before grasping, then checks the grip with a short lift.
 
 <table>
   <tr>
@@ -44,7 +44,7 @@ flowchart LR
     F -->|Episode ends| E["Native task evaluation"]
 ```
 
-[Explore the control loop](https://yanglei18.github.io/EmboDive-Project/#method) · [Step through the token stream](https://yanglei18.github.io/EmboDive-Project/#streaming)
+[Explore the control loop](https://yanglei18.github.io/EmboDive-Project/#method) · [Step through the token stream](https://yanglei18.github.io/EmboDive-Project/#streaming) · [Static cover](docs/media/embodive.png)
 
 </details>
 

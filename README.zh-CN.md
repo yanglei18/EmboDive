@@ -1,16 +1,16 @@
 <h1 align="center">
-  <a href="https://yanglei18.github.io/EmboDive-Project/"><img src="docs/media/embodive.png" width="100%" alt="EmboDive — 基于本地流式推理的实时机器人操作"></a>
+  <a href="https://yanglei18.github.io/EmboDive-Project/"><img src="docs/media/embodive-replay.gif" width="100%" alt="EmboDive — 基于本地流式推理的实时机器人操作。仿真机械臂抓取碗、试提并放到盘上。"></a>
 </h1>
 
 <p align="center">
   <a href="https://yanglei18.github.io/EmboDive-Project/"><b>项目主页</b></a> &nbsp;·&nbsp;
-  <a href="https://yanglei18.github.io/EmboDive-Project/#experience"><b>观看演示</b></a> &nbsp;·&nbsp;
+  <a href="https://yanglei18.github.io/EmboDive-Project/assets/video/hero-bowl.mp4"><b>▶ 播放视频</b></a> &nbsp;·&nbsp;
   <a href="https://yanglei18.github.io/EmboDive-Project/#results"><b>实验结果</b></a> &nbsp;·&nbsp;
   <a href="README.md">English</a><br>
   技术报告 <code>Coming Soon</code>
 </p>
 
-**EmboDive** 让机器人在本地语言模型生成计划时就开始移动。以取碗为例，模型一旦指明目标，机械臂就可以先移到碗的上方。控制器确认完整计划有效后才会抓取，再通过一次短距离试提判断是否抓稳。
+**EmboDive** 让机器人在本地语言模型生成计划时就开始移动。在这段 [LIBERO-Pro 仿真回放](https://yanglei18.github.io/EmboDive-Project/#experience)中，模型一旦指明目标，机械臂就可以先移到碗的上方。控制器确认完整计划有效后才会抓取，再通过一次短距离试提判断是否抓稳。
 
 <table>
   <tr>
@@ -44,7 +44,7 @@ flowchart LR
     F -->|回合结束| E["环境原生判定"]
 ```
 
-[查看控制流程](https://yanglei18.github.io/EmboDive-Project/#method) · [逐步查看流式输出](https://yanglei18.github.io/EmboDive-Project/#streaming)
+[查看控制流程](https://yanglei18.github.io/EmboDive-Project/#method) · [逐步查看流式输出](https://yanglei18.github.io/EmboDive-Project/#streaming) · [静态封面](docs/media/embodive.png)
 
 </details>
 

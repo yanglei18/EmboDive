@@ -90,7 +90,7 @@
     },
     "README.md": {
       "input": "README.md",
-      "sha256": "80d7d3cc35129caad5ba10e8bb76796eab1db6adeb365c50cbc5831275caf9cd",
+      "sha256": "412f59ff5f3e7178519aeb6a7a7667d48648cd6f5c62c627e43873d597c404da",
       "requires": []
     },
     "THIRD_PARTY_NOTICES.md": {
@@ -605,7 +605,12 @@
     },
     "README.zh-CN.md": {
       "input": "README.zh-CN.md",
-      "sha256": "8c8d466f37adf239d5f71ddfe761202a47c610dcdbbd5318637fa50f8b9a5a7d",
+      "sha256": "3c93dd8bed750932e3972f7a56f555e0a8d6ffbd0975d1cc60fc709dd53e575b",
+      "requires": []
+    },
+    "docs/media/embodive-replay.gif": {
+      "input": "docs/media/embodive-replay.gif",
+      "sha256": "186d2966b7c3de8ece40780b673028785847e04663ff1a21f458a4b3e14c4337",
       "requires": []
     },
     "docs/media/embodive.png": {
