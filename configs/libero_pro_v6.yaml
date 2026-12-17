@@ -1,0 +1,10 @@
+# Relative paths are resolved from the working directory.
+# The inference endpoint is supplied through EMBODIVE_BASE_URL only.
+protocol: pro-v6
+model:
+  name: Qwen3.8-27B-UD-Q4_K_M
+  timeout_s: 45
+paths:
+  data_root: ./data
+  output_root: ./outputs
+  # calibration: ./data/calibration.npz     # default: <data_root>/calibration.npz

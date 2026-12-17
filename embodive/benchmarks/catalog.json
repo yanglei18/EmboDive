@@ -1,0 +1,36 @@
+{
+  "libero": {
+    "standard40": {
+      "count": 40,
+      "source_release": "84dfc840cb1981cbe058b6134f4828f838332f0fad6aff02a0f09c7c0933410e",
+      "reference_successes": 31,
+      "roster_sha256": "87145c9398ba4d5bb2c669dfd9901f50a8685073cfce60c348b93a10b2270424"
+    },
+    "scaled80": {
+      "count": 80,
+      "source_release": "298b14d475290b3f575a79bbcc11090aa82e9a8e3af776a04ab2b7d9679660c0",
+      "reference_successes": 58,
+      "roster_sha256": "3fd1c5f1a6ac3491da8727c2eb51bd73808e77e6fa6dca23cc2f3816ac2fd17d"
+    }
+  },
+  "libero_pro": {
+    "standard32": {
+      "count": 32,
+      "source_release": "627d672e6a81132849a35b80a19071437f58fe7a4e09aac65e046dc0c143479c",
+      "reference_successes": 22,
+      "roster_sha256": "34cf836a8eb25208f87b77c87b579c40b27becb142835a62b827856de3502ab5"
+    },
+    "scaled80": {
+      "count": 80,
+      "source_release": "60e81a12259458029014612869a9585cf2b4b900b2c678d6dbf5f9d11c623897",
+      "reference_successes": 56,
+      "roster_sha256": "66be4bd152c6c257f9cf92fd07fc0cc5e701d31e51b0280e8759d46ecef10f7a"
+    },
+    "full160": {
+      "count": 160,
+      "source_release": "08ad4f800dd71a4194928fd6867166fc085c630f3d96c64e364ec11b539cccb9",
+      "reference_successes": 108,
+      "roster_sha256": "df0aeec8f30be4827a7ee81937bc077731d2eb1ed65af78ac32e83f879ded106"
+    }
+  }
+}

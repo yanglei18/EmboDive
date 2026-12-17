@@ -1,0 +1,1128 @@
+{
+  "version": "0.1.0.dev2+rt1.oss2",
+  "project": "[build-system]\nrequires = [\"setuptools==79.0.1\"]\nbuild-backend = \"setuptools.build_meta\"\n\n[project]\nname = \"embodive\"\nversion = \"@VERSION@\"\ndescription = \"EmboDive shared decision core for LIBERO and RoboTwin (development candidate)\"\nreadme = \"README.md\"\nlicense = \"Apache-2.0 AND CC-BY-4.0\"\nclassifiers = [\"Private :: Do Not Upload\"]\nlicense-files = [\"LICENSE\", \"NOTICE\", \"THIRD_PARTY_NOTICES.md\", \"LICENSES/CC-BY-4.0.txt\"]\nrequires-python = \">=3.10,<3.12\"\ndependencies = [\n    \"numpy==1.26.4\",\n    \"scipy>=1.13.1,<=1.15.3\",\n    \"opencv-python==4.10.0.84\",\n    \"PyYAML>=6.0,<7\",\n]\n\n[project.optional-dependencies]\nsim = [\n    \"scipy==1.13.1\",\n    \"mujoco==3.2.7\",\n    \"robosuite==1.4.1\",\n    \"numba==0.60.0\",\n    \"bddl==1.0.1\",\n    \"gym==0.25.2\",\n    \"PyOpenGL>=3.1.6,<=4.0.0\",\n    \"matplotlib>=3.7,<3.12\",\n    \"cloudpickle>=2,<4\",\n    \"easydict>=1.9,<2\",\n    \"future==1.0.0\",\n    \"setuptools>=70.1,<81\",\n]\nplus = [\n    \"Wand>=0.6,<0.8\",\n    \"scikit-image>=0.22,<0.26\",\n    \"h5py>=3.9,<4\",\n]\nrobotwin = [\n    \"scipy==1.15.3\",\n    \"mplib==0.2.1\",\n    \"sapien==3.0.0b1\",\n    \"transforms3d==0.4.2\",\n    \"trimesh==4.4.3\",\n    \"toppra==0.6.3\",\n    \"gymnasium==0.29.1\",\n]\ntest = [\"pytest>=8,<10\"]\n\n[project.scripts]\nembodive-run = \"embodive.runner:main\"\nembodive-evaluate = \"embodive.evaluation:main\"\n\n[tool.setuptools.packages.find]\ninclude = [\"embodive\", \"embodive.*\"]\n\n[tool.setuptools.package-data]\n\"embodive.benchmarks\" = [\"*.json\"]\n\"embodive.adapters.libero\" = [\"*.json\"]\n\"embodive.adapters.libero_plus\" = [\"*.json\"]\n\"embodive.adapters.robotwin\" = [\"*.json\"]\n\"embodive.extensions\" = [\"v_*/*.json\", \"v_*/*.py\"]\n\n[tool.pytest.ini_options]\ntestpaths = [\"tests\"]\naddopts = \"-p no:cacheprovider\"\n",
+  "catalog": {
+    "libero": {
+      "standard40": {
+        "count": 40,
+        "source_release": "84dfc840cb1981cbe058b6134f4828f838332f0fad6aff02a0f09c7c0933410e",
+        "reference_successes": 31,
+        "roster_sha256": "87145c9398ba4d5bb2c669dfd9901f50a8685073cfce60c348b93a10b2270424"
+      },
+      "scaled80": {
+        "count": 80,
+        "source_release": "298b14d475290b3f575a79bbcc11090aa82e9a8e3af776a04ab2b7d9679660c0",
+        "reference_successes": 58,
+        "roster_sha256": "3fd1c5f1a6ac3491da8727c2eb51bd73808e77e6fa6dca23cc2f3816ac2fd17d"
+      }
+    },
+    "libero_pro": {
+      "standard32": {
+        "count": 32,
+        "source_release": "627d672e6a81132849a35b80a19071437f58fe7a4e09aac65e046dc0c143479c",
+        "reference_successes": 22,
+        "roster_sha256": "34cf836a8eb25208f87b77c87b579c40b27becb142835a62b827856de3502ab5"
+      },
+      "scaled80": {
+        "count": 80,
+        "source_release": "60e81a12259458029014612869a9585cf2b4b900b2c678d6dbf5f9d11c623897",
+        "reference_successes": 56,
+        "roster_sha256": "66be4bd152c6c257f9cf92fd07fc0cc5e701d31e51b0280e8759d46ecef10f7a"
+      },
+      "full160": {
+        "count": 160,
+        "source_release": "08ad4f800dd71a4194928fd6867166fc085c630f3d96c64e364ec11b539cccb9",
+        "reference_successes": 108,
+        "roster_sha256": "df0aeec8f30be4827a7ee81937bc077731d2eb1ed65af78ac32e83f879ded106"
+      }
+    },
+    "libero_plus": {
+      "standard28": {
+        "count": 28,
+        "source_release": "f1617300856e8ca53f17d43eb7371a24fe6adb3adfc4b56c6f796963181ab150",
+        "reference_successes": 17,
+        "roster_sha256": "6006c5cfd9d822e2c3b38c943d6c17b0d0fa7b56365906736f7dfa9260feda4b"
+      },
+      "scaled56": {
+        "count": 56,
+        "source_release": "f1617300856e8ca53f17d43eb7371a24fe6adb3adfc4b56c6f796963181ab150",
+        "reference_successes": 36,
+        "roster_sha256": "c4828b6be99b4d79b0bbdb7026a20ac146f58bcf8c83e9e7e4c322f939d5229c",
+        "runner_sha256": "5c230a2e7d12ea917b992064ad519411e096a913e078681dd62af8cb2b398486"
+      }
+    },
+    "robotwin": {
+      "core32_v2": {
+        "count": 32,
+        "source_release": "042510349767828eb71b3408bc7c19dc74f2723754551a39c89b8331273dc9cb",
+        "reference_successes": 25,
+        "roster_sha256": "fb75e24531a8e0a5ea96ee081a6b2b86067f651289385309dcffa9040ef12671",
+        "reference_classification": "development_retest"
+      }
+    }
+  },
+  "runtimes": {
+    "libero": "54958254b4b04f9e1813870211dae96640624c8b29725616bbcd5226e9feda26",
+    "plus": "6e1359483d3e6e0962b415413b01b7b2ac7fc3982ba819b2d76c97fcbe60bf12",
+    "twin": "139340f72819d1cc7bd95b5f766e9a381a0049af9791d802510eedfbf16de0e1",
+    "full": "030ac16569b4469db78f71df32559447da56841454e44ed1d7ac0928cc126f14"
+  },
+  "files": {
+    ".gitignore": {
+      "input": ".gitignore",
+      "sha256": "a8b647d8f89db1cb504906b8bdd00c390836f59e50c264d8b2dcca2e7a28dfc4",
+      "requires": []
+    },
+    "LICENSE": {
+      "input": "LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "requires": []
+    },
+    "LICENSES/CC-BY-4.0.txt": {
+      "input": "LICENSES/CC-BY-4.0.txt",
+      "sha256": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744",
+      "requires": []
+    },
+    "NOTICE": {
+      "input": "NOTICE",
+      "sha256": "16b93f2b74ad2cc9828c4770cb6d71243ecd779c84393f7b450393e927b89d25",
+      "requires": []
+    },
+    "README.md": {
+      "input": "README.md",
+      "sha256": "80d7d3cc35129caad5ba10e8bb76796eab1db6adeb365c50cbc5831275caf9cd",
+      "requires": []
+    },
+    "THIRD_PARTY_NOTICES.md": {
+      "input": "THIRD_PARTY_NOTICES.md",
+      "sha256": "a2a40fb9b808ea2603832961a73c5bbf8a3959d4abff09abafaeaab1b60b135c",
+      "requires": []
+    },
+    "configs/evaluation.yaml": {
+      "input": "configs/evaluation.yaml",
+      "sha256": "08d376ec0380af101927fc48796bdd001cdd41acb09e9a67e4291197a0cfbb50",
+      "requires": []
+    },
+    "configs/libero_pro_v6.yaml": {
+      "input": "configs/libero_pro_v6.yaml",
+      "sha256": "9e4eebc5323bdf5f74ee398a1e16d704b702326856fad66892e1dc896c37d742",
+      "requires": []
+    },
+    "docs/libero_plus.md": {
+      "input": "optional/files/docs/libero_plus.md",
+      "sha256": "1bceb491913d4a754dd76c9f3e4cbf0e454e4fe099232c5227f2901db16bc568",
+      "requires": [
+        "libero_plus"
+      ]
+    },
+    "docs/robotwin.md": {
+      "input": "optional/files/docs/robotwin.md",
+      "sha256": "07b9213eaee9a6f8ce120f0b226759e98a59d39d10c439b48005304975459fd7",
+      "requires": [
+        "robotwin"
+      ]
+    },
+    "embodive/__init__.py": {
+      "input": "embodive/__init__.py",
+      "sha256": "58c35bf938a5a4d1f5a27dae9043d7feaa0011f74326f31f6438f5040ac740d8",
+      "requires": []
+    },
+    "embodive/adapters/__init__.py": {
+      "input": "embodive/adapters/__init__.py",
+      "sha256": "b1ca419db9bf70c6cf0e63bd5b6ad6d524ca3ff72d61df2ad593f8701db0f4af",
+      "requires": []
+    },
+    "embodive/adapters/libero/__init__.py": {
+      "input": "embodive/adapters/libero/__init__.py",
+      "sha256": "c95720cab31953da69ffa19cef46b5af69de99c4968f34e46102b4fe0b06458b",
+      "requires": []
+    },
+    "embodive/adapters/libero/presets.json": {
+      "input": "embodive/adapters/libero/presets.json",
+      "sha256": "549c5dbc49dacdcc44179ddd47dc5f807ec505813c0892322c136ba1d08bd311",
+      "requires": []
+    },
+    "embodive/adapters/libero/tasks.json": {
+      "input": "embodive/adapters/libero/tasks.json",
+      "sha256": "97835d80491da8502ac6399888d4b74da1bba75197f589928b3ac87cbbdf5d33",
+      "requires": []
+    },
+    "embodive/adapters/libero_plus/__init__.py": {
+      "input": "optional/files/embodive/adapters/libero_plus/__init__.py",
+      "sha256": "3ebd223db8cfec4ebe0b591519b42215fc50e5207340f15f94d94ddbf60d4f57",
+      "requires": [
+        "libero_plus"
+      ]
+    },
+    "embodive/adapters/libero_plus/carry.py": {
+      "input": "optional/files/embodive/adapters/libero_plus/carry.py",
+      "sha256": "a5beb111e360f3c30aa7e45cabec3e27339133369f92f0651c925aa6a3db88f7",
+      "requires": [
+        "libero_plus"
+      ]
+    },
+    "embodive/adapters/libero_plus/clock.py": {
+      "input": "optional/files/embodive/adapters/libero_plus/clock.py",
+      "sha256": "67e12fe1792d450d9c454430f3383f40d6fa222773d7ad492ce80bcc8e718ea1",
+      "requires": [
+        "libero_plus"
+      ]
+    },
+    "embodive/adapters/libero_plus/episode.py": {
+      "input": "optional/files/embodive/adapters/libero_plus/episode.py",
+      "sha256": "6f946b3875ecad74a31cd0f7308b7e8be0514c9dc0f742286d0e26c8c5666b35",
+      "requires": [
+        "libero_plus"
+      ]
+    },
+    "embodive/adapters/libero_plus/native.py": {
+      "input": "optional/files/embodive/adapters/libero_plus/native.py",
+      "sha256": "ea942315a53498bb0796a565176db7fdabf53e88a97897672599e66e06d28eb0",
+      "requires": [
+        "libero_plus"
+      ]
+    },
+    "embodive/adapters/libero_plus/presets.json": {
+      "input": "optional/files/embodive/adapters/libero_plus/presets.json",
+      "sha256": "a0a10968a19b581fa01694443a6a90d7bb38ef74434c51e4452c5f0f946dcc19",
+      "requires": [
+        "libero_plus"
+      ]
+    },
+    "embodive/adapters/robotwin/__init__.py": {
+      "input": "optional/files/embodive/adapters/robotwin/__init__.py",
+      "sha256": "a0754e3da93cdf44d321f139672bde4d84253ab48f6dd2d30f382c41720677b5",
+      "requires": [
+        "robotwin"
+      ]
+    },
+    "embodive/adapters/robotwin/kinematics.py": {
+      "input": "optional/files/embodive/adapters/robotwin/kinematics.py",
+      "sha256": "99d62681091843d3bc5934e495f0ee8a5ad271606ccb8f214e5324eb2242d49a",
+      "requires": [
+        "robotwin"
+      ]
+    },
+    "embodive/adapters/robotwin/official.py": {
+      "input": "optional/files/embodive/adapters/robotwin/official.py",
+      "sha256": "ee32c0114eaababa4e80e30dcac4dc7810ce6701ee631204958f345a0306b633",
+      "requires": [
+        "robotwin"
+      ]
+    },
+    "embodive/adapters/robotwin/pins.json": {
+      "input": "optional/files/embodive/adapters/robotwin/pins.json",
+      "sha256": "ad6b131be507f505e0a37d211801aeef7295120c1618b4379ad1472a1494d7e4",
+      "requires": [
+        "robotwin"
+      ]
+    },
+    "embodive/adapters/robotwin/servo.py": {
+      "input": "optional/files/embodive/adapters/robotwin/servo.py",
+      "sha256": "2d68d4515c180b5972fc10f63dec895294bca944428cc79d6b8af587e0187c99",
+      "requires": [
+        "robotwin"
+      ]
+    },
+    "embodive/adapters/robotwin/v2_policy.py": {
+      "input": "optional/files/embodive/adapters/robotwin/v2_policy.py",
+      "sha256": "8d53b8b94a240a9b048c09ef269ccb9ac8e59f31975ccc10e5a735c22c28508d",
+      "requires": [
+        "robotwin"
+      ]
+    },
+    "embodive/adapters/robotwin/v2_scene.py": {
+      "input": "optional/files/embodive/adapters/robotwin/v2_scene.py",
+      "sha256": "04571f0b503229619f13984d98de10b802148df0105b0f304f3fba3be8a2079b",
+      "requires": [
+        "robotwin"
+      ]
+    },
+    "embodive/assets.py": {
+      "input": "embodive/assets.py",
+      "sha256": "2ed0394bee0b7c213f3bb7030ebfc7d37396f83edbfad9c398477f1aa0665d09",
+      "requires": []
+    },
+    "embodive/benchmarks/__init__.py": {
+      "input": "embodive/benchmarks/__init__.py",
+      "sha256": "1443ca03c9cc242864bdee3d7d90d63cdc6f29dca9480b6563ece56671344491",
+      "requires": []
+    },
+    "embodive/benchmarks/environment.json": {
+      "input": "embodive/benchmarks/environment.json",
+      "sha256": "32d2629f32b22c82bb7d2dbb153e21dad0f7181bd765f13b586675353f1c8c35",
+      "requires": []
+    },
+    "embodive/benchmarks/extensions.py": {
+      "input": "embodive/benchmarks/extensions.py",
+      "sha256": "de81c7169498666f23afe49e5e49842524b5f7bc2eded3652be17749e018c2c4",
+      "requires": []
+    },
+    "embodive/benchmarks/presets.json": {
+      "input": "embodive/benchmarks/presets.json",
+      "sha256": "ed3b71a330001a22298a8d9aa378ab8cf110f5825cc869e0e3fef34ead8e4cc5",
+      "requires": []
+    },
+    "embodive/benchmarks/registry.py": {
+      "input": "embodive/benchmarks/registry.py",
+      "sha256": "f5b24017d184b9dcc8ca19b53cb6f6635c884739b5820efd71890ffa0c0d3994",
+      "requires": []
+    },
+    "embodive/benchmarks/tasks.json": {
+      "input": "embodive/benchmarks/tasks.json",
+      "sha256": "85e50812a9ebf1b9b5e38e6a8386f39c5c189b717e2d665b5bbb0b57303fe617",
+      "requires": []
+    },
+    "embodive/config.py": {
+      "input": "embodive/config.py",
+      "sha256": "403c619fb5671b63c8b697b06f635f3a5c70ca75c6605e5d29f6c39f3d0c4b2b",
+      "requires": []
+    },
+    "embodive/control/__init__.py": {
+      "input": "embodive/control/__init__.py",
+      "sha256": "438dde07e6658960afbb178db20b87d3a2fb1bd41e1436576924beb9ae667862",
+      "requires": []
+    },
+    "embodive/control/articulate.py": {
+      "input": "embodive/control/articulate.py",
+      "sha256": "f65d1259f634018a337f030b85cbdfdadccaf74a2e8aefecaa407c37cfbd891d",
+      "requires": []
+    },
+    "embodive/control/libero.py": {
+      "input": "embodive/control/libero.py",
+      "sha256": "79308259ce7a22dbc81e860d21f47c702111f7833e54966eba050b49f1118a00",
+      "requires": []
+    },
+    "embodive/control/policy.py": {
+      "input": "embodive/control/policy.py",
+      "sha256": "738092959844f54ff446661cd21ae68f878debbe5a7b0e8435409efa01d64682",
+      "requires": []
+    },
+    "embodive/control/servo.py": {
+      "input": "embodive/control/servo.py",
+      "sha256": "355b349fc8ee355e5ec7ee27f9dba133a9a9d0346bf8df79f3f3a3584bf96bb0",
+      "requires": []
+    },
+    "embodive/control/transfer.py": {
+      "input": "embodive/control/transfer.py",
+      "sha256": "14ad91d644134b4db774baa29b10ef3fd8062d10dcc0a7fcdd48b258483934d6",
+      "requires": []
+    },
+    "embodive/core/__init__.py": {
+      "input": "embodive/core/__init__.py",
+      "sha256": "9bd481c3655fb66e9ee9191ec5ee3a8916feed482096764c06b6c5941f0b3cb5",
+      "requires": []
+    },
+    "embodive/core/agent.py": {
+      "input": "embodive/core/agent.py",
+      "sha256": "5fdb46a883f83376d87d4cb338b8210c1a243979f6dcf6c5ab4624f507f41c6a",
+      "requires": []
+    },
+    "embodive/core/executor.py": {
+      "input": "embodive/core/executor.py",
+      "sha256": "bdbd6e02a221381b536ea279046651c811ad4b5bba9c39e45a1d5690b027a0ed",
+      "requires": []
+    },
+    "embodive/core/planner.py": {
+      "input": "embodive/core/planner.py",
+      "sha256": "ebd2d7cc7f9b9a1f3edeba904467176ecb5c93593094d83c605174f2ff7f02fc",
+      "requires": []
+    },
+    "embodive/core/recovery.py": {
+      "input": "embodive/core/recovery.py",
+      "sha256": "8b74c21aeab6c54f3deccc4d5162f260703dc2940881961b6f0af3fdefe1f658",
+      "requires": []
+    },
+    "embodive/effects/__init__.py": {
+      "input": "embodive/effects/__init__.py",
+      "sha256": "1487dbda2572257d989158d5d2a8636f2963d379692e0d2d911404b61d093b48",
+      "requires": []
+    },
+    "embodive/effects/async_monitor.py": {
+      "input": "embodive/effects/async_monitor.py",
+      "sha256": "c77601d1b08b5e760a999779e29f0ec7b60c763e61f7227eedfe16adc6af199b",
+      "requires": []
+    },
+    "embodive/effects/contact.py": {
+      "input": "embodive/effects/contact.py",
+      "sha256": "5431992f1e15bf56943b7bf3b2975ab52c2c288cd0866428a9d5e110d46df40a",
+      "requires": []
+    },
+    "embodive/effects/controller.py": {
+      "input": "embodive/effects/controller.py",
+      "sha256": "0f80ccd6967f2fcd423c21de20d6b7af39e606a75a3e11e7e14f03bab0c8c2bc",
+      "requires": []
+    },
+    "embodive/effects/delivery.py": {
+      "input": "embodive/effects/delivery.py",
+      "sha256": "359a06f124f591a8840693b6a25e6de7ee7b53ecc41617934144605e45c3c649",
+      "requires": []
+    },
+    "embodive/effects/vision.py": {
+      "input": "embodive/effects/vision.py",
+      "sha256": "3ddc020b56924f424325420b6a94c5c38d64a6351f5185242df6017837d27391",
+      "requires": []
+    },
+    "embodive/evaluation.py": {
+      "input": "embodive/evaluation.py",
+      "sha256": "a0e7d29f9802aef68cc15c2d2cb71e593fc0c69a93ab28f5357bdbf01c526231",
+      "requires": []
+    },
+    "embodive/extensions/__init__.py": {
+      "input": "embodive/extensions/__init__.py",
+      "sha256": "de4440b36ba15bc18bea9fcee259baaf372d72a6b7987cb087c1020827c5ab4e",
+      "requires": []
+    },
+    "embodive/perception/__init__.py": {
+      "input": "embodive/perception/__init__.py",
+      "sha256": "a58ddd608ba93551e29559cf29fd0a647264995e01d3d16484e43fc8c674e369",
+      "requires": []
+    },
+    "embodive/perception/calibration.py": {
+      "input": "embodive/perception/calibration.py",
+      "sha256": "722576f512557f64af7d238685c5544e691813ebe42e9a5738bdd154261b866d",
+      "requires": []
+    },
+    "embodive/perception/camera.py": {
+      "input": "embodive/perception/camera.py",
+      "sha256": "d29c2cce4271959fde78d7842d9ef9b20ff72baadf627e865880c04cbbf46f1d",
+      "requires": []
+    },
+    "embodive/perception/sensor.py": {
+      "input": "embodive/perception/sensor.py",
+      "sha256": "0f45de7091eda19db06e9c58cb9acf723b2c97a4f70c6d7ddbe4ee2830987d37",
+      "requires": []
+    },
+    "embodive/perception/spatial.py": {
+      "input": "embodive/perception/spatial.py",
+      "sha256": "a68699c0de5f993d385c9710cb9a049afd9087bc61fa3fd73332331887c92ae8",
+      "requires": []
+    },
+    "embodive/perception/vision.py": {
+      "input": "embodive/perception/vision.py",
+      "sha256": "dc63cea8670429494ea9d433f33f0ce431c3b61c908a1b49aeafa7fcebaa8cff",
+      "requires": []
+    },
+    "embodive/planning/__init__.py": {
+      "input": "embodive/planning/__init__.py",
+      "sha256": "e303566136c39c9a48bd8b7887fd222db16d4f9019723537138b0b5437d17cc3",
+      "requires": []
+    },
+    "embodive/planning/span_plan.py": {
+      "input": "embodive/planning/span_plan.py",
+      "sha256": "5d8b5e733dca7e390e3377479b7de5c393a1e86b74a4ff6bacca16422338fe53",
+      "requires": []
+    },
+    "embodive/planning/streaming.py": {
+      "input": "embodive/planning/streaming.py",
+      "sha256": "90aa8419dc54be9f7a501c3e8794642adbc72b7484c29459c18552ce7ab60390",
+      "requires": []
+    },
+    "embodive/planning/task_plan.py": {
+      "input": "embodive/planning/task_plan.py",
+      "sha256": "1179eb16b9f30bc9cbfa890e540df838db1f0445cf5d988bacc5b96af99c6a9c",
+      "requires": []
+    },
+    "embodive/runner.py": {
+      "input": "embodive/runner.py",
+      "sha256": "06c9209cfb5c24c3ebe4e505aa2e00841f8b9a51af2e878eb522645897ed774f",
+      "requires": []
+    },
+    "embodive/simulation/__init__.py": {
+      "input": "embodive/simulation/__init__.py",
+      "sha256": "80fba21846ec837030a6d4902027157e43cb1bd73653805a5ed657efa570d4a4",
+      "requires": []
+    },
+    "embodive/simulation/episode.py": {
+      "input": "embodive/simulation/episode.py",
+      "sha256": "e679b70fc3702a4a4317a1bca8b94c88f8a9d1e5bfe3f714e323000a58491aff",
+      "requires": []
+    },
+    "embodive/simulation/libero_pro.py": {
+      "input": "embodive/simulation/libero_pro.py",
+      "sha256": "76d51d089bf350f00c74052bde6b7c4d08ee9f8e634e3ee0d11533b5b74eda80",
+      "requires": []
+    },
+    "embodive/simulation/monitor.py": {
+      "input": "embodive/simulation/monitor.py",
+      "sha256": "78dd72282d6866b2c0a2969e39c8a69a81784844d6d89053aa031ab86a8a606d",
+      "requires": []
+    },
+    "embodive/simulation/runtime.py": {
+      "input": "embodive/simulation/runtime.py",
+      "sha256": "abeac45eaa1f8abbb703d57f67d14f75f25650bac67b8046471f5ea5593af684",
+      "requires": []
+    },
+    "embodive/simulation/states.py": {
+      "input": "embodive/simulation/states.py",
+      "sha256": "8d032aaa8bc63336ccdcbc338ed743313c8351d1c951f4c7ca466e78b71aadb6",
+      "requires": []
+    },
+    "scripts/evaluate.py": {
+      "input": "scripts/evaluate.py",
+      "sha256": "91f690799713679f9388aae09daa4d1cb0942c1fd1381acdff05d38c65e110bc",
+      "requires": []
+    },
+    "scripts/prepare_calibration.py": {
+      "input": "scripts/prepare_calibration.py",
+      "sha256": "eeff29a87da7e5a9476370d562e85f153493c6ccd3ca982542b4c7f0b92a700c",
+      "requires": []
+    },
+    "scripts/prepare_libero.py": {
+      "input": "scripts/prepare_libero.py",
+      "sha256": "1863b9d242778ca36a08a7116628f6520c622c8fa3bfab8643756340ebf71cdd",
+      "requires": []
+    },
+    "scripts/prepare_plus.py": {
+      "input": "optional/files/scripts/prepare_plus.py",
+      "sha256": "2a65bf7f3767d87cdae6bb3583ea265ae38e628739613e2106b91a91225d3bed",
+      "requires": [
+        "libero_plus"
+      ]
+    },
+    "scripts/run_episode.py": {
+      "input": "scripts/run_episode.py",
+      "sha256": "2845627c5ffd367e2ac33cd08970dc44b8b99fe04690a178a6180a19a2d84724",
+      "requires": []
+    },
+    "scripts/verify_source.py": {
+      "input": "scripts/verify_source.py",
+      "sha256": "bc3778ea3285f32fe6ebad7f399e1e2540af0b8b489476442305dc7e6d94f7b2",
+      "requires": []
+    },
+    "tests/test_arm_geometry.py": {
+      "input": "optional/files/tests/test_arm_geometry.py",
+      "sha256": "ec4ebde2460e980e4d3641a82ddd10530e76e530e865bf76b2adc2a8787f3cbb",
+      "requires": [
+        "robotwin"
+      ]
+    },
+    "tests/test_assets.py": {
+      "input": "tests/test_assets.py",
+      "sha256": "8120506d3409cfb6663a1d6e3a9af43ec9e178c522f1979530ada158ad852f1e",
+      "requires": []
+    },
+    "tests/test_catalog.py": {
+      "input": "optional/files/tests/test_catalog.py",
+      "sha256": "de7e8d118b377d887c64c8ac715a5238d707d511d803a3efd2073403508c82f9",
+      "requires": [
+        "libero_plus",
+        "robotwin"
+      ]
+    },
+    "tests/test_compilation_cache.py": {
+      "input": "tests/test_compilation_cache.py",
+      "sha256": "3ca1b608681ddbb2977c728cf497ff0cbf77fa8683903438505d280959a92022",
+      "requires": []
+    },
+    "tests/test_core_agent.py": {
+      "input": "optional/files/tests/test_core_agent.py",
+      "sha256": "0f6c0b170eee32665200848b9b01d9ad8e50675bfa592372a4a588c31fe5c278",
+      "requires": [
+        "libero_plus",
+        "robotwin"
+      ]
+    },
+    "tests/test_core_planner.py": {
+      "input": "tests/test_core_planner.py",
+      "sha256": "fbff2c19ed26d025058d1dcade922d8510e5b56bcc732bbd127289c8034b2df9",
+      "requires": []
+    },
+    "tests/test_effect_delivery.py": {
+      "input": "tests/test_effect_delivery.py",
+      "sha256": "6b1828d983edd11cdb559c13f33b44f73e16730a6f52d83e3e4156490dc19919",
+      "requires": []
+    },
+    "tests/test_effect_vision.py": {
+      "input": "tests/test_effect_vision.py",
+      "sha256": "95a272291d157f25bbcf274dc35f198fde943cda30dc475c92f196ef12874c18",
+      "requires": []
+    },
+    "tests/test_planning.py": {
+      "input": "tests/test_planning.py",
+      "sha256": "7d14d4691b2e4922045d4acc2f4f04792ef5d1350e4bd02695a0375555d5532a",
+      "requires": []
+    },
+    "tests/test_plus.py": {
+      "input": "optional/files/tests/test_plus.py",
+      "sha256": "35330af5c929f033b0250e2a18492e73eebf7c9b54e24f4df23e5c776547bec7",
+      "requires": [
+        "libero_plus"
+      ]
+    },
+    "tests/test_plus28_clock.py": {
+      "input": "optional/files/tests/test_plus28_clock.py",
+      "sha256": "8364947966a1eef9be761cd0750200d094d17350475b1845eef18a1c4d6819aa",
+      "requires": [
+        "libero_plus"
+      ]
+    },
+    "tests/test_plus28_effect_camera.py": {
+      "input": "optional/files/tests/test_plus28_effect_camera.py",
+      "sha256": "b59be8ec372aa257ac36bc827fcfce108a3c7b09043b4bb5552f93db4b785bb2",
+      "requires": [
+        "libero_plus"
+      ]
+    },
+    "tests/test_plus_native.py": {
+      "input": "optional/files/tests/test_plus_native.py",
+      "sha256": "a1711d08d1fc64054cc6612282e879e483790484002e45f0d9d02705b9ba9a8b",
+      "requires": [
+        "libero_plus"
+      ]
+    },
+    "tests/test_policy.py": {
+      "input": "tests/test_policy.py",
+      "sha256": "520275ba8721947e1defa074dfc3d2ba658a3b80e93fa735f5a86be9af9c8c82",
+      "requires": []
+    },
+    "tests/test_pro_effect_contact.py": {
+      "input": "tests/test_pro_effect_contact.py",
+      "sha256": "c816207d23d0d4bca44b8d624934e0b259c0972705b289c41765f16e52d3671c",
+      "requires": []
+    },
+    "tests/test_pro_effect_control.py": {
+      "input": "tests/test_pro_effect_control.py",
+      "sha256": "6ac2f281f7480f926c99d5d711f2ea6bcb92ea7f525f93fc2b0effe830e03f7f",
+      "requires": []
+    },
+    "tests/test_robotwin.py": {
+      "input": "optional/files/tests/test_robotwin.py",
+      "sha256": "3a42c0d4b504881557cbff21c0d1265198e2871de58a38276e7b8f3e70d5dc0d",
+      "requires": [
+        "robotwin"
+      ]
+    },
+    "tests/test_runner.py": {
+      "input": "tests/test_runner.py",
+      "sha256": "01e5452f017657cc514e5922bcde010f5bf0f5868f5ed29bd31894787b8e1323",
+      "requires": []
+    },
+    "tests/test_streaming.py": {
+      "input": "tests/test_streaming.py",
+      "sha256": "531dab98536b6ff9249cc32c05e2420d888ab9027572193503caf65c9b77032f",
+      "requires": []
+    },
+    "README.zh-CN.md": {
+      "input": "README.zh-CN.md",
+      "sha256": "8c8d466f37adf239d5f71ddfe761202a47c610dcdbbd5318637fa50f8b9a5a7d",
+      "requires": []
+    },
+    "docs/media/embodive.png": {
+      "input": "docs/media/embodive.png",
+      "sha256": "70531386feb40c63fe811d07fdc93ea563fdc3d7edf5454e88c6d01770d807ef",
+      "requires": []
+    },
+    "docs/media/lift.gif": {
+      "input": "docs/media/lift.gif",
+      "sha256": "6c0f0a2864f5a913fc53b27bbeb0eca869cceb41e6cd506df119af19d2437ed5",
+      "requires": []
+    },
+    "docs/media/stack.gif": {
+      "input": "docs/media/stack.gif",
+      "sha256": "b6ae8469bfc9a46cf2d2d021ec78e9f0065500fe38fb3a06fc6a112789f31442",
+      "requires": []
+    },
+    "docs/media/stream.gif": {
+      "input": "docs/media/stream.gif",
+      "sha256": "8f0994e2af7efd3d1c95aaaf1bedbc759a36b6520975192b5e43e47aa61189ca",
+      "requires": []
+    }
+  },
+  "libero_plus": {
+    "rows": [
+      [
+        0,
+        640,
+        "53a7516571412a2f46a27cbf",
+        "9b6927b6ef03460ab055141e",
+        "d116842e01703fbea595511db813a3816c8d9f2302b4e979ebec4f15b7a750a2"
+      ],
+      [
+        1,
+        803,
+        "4a4e545483a3fe30cf0ef3dc",
+        "b987f7b11e8f9b47353cd788",
+        "18c4d582007cfa2a76303af28f67aeab015a8f95fac59ea882ec786c120b8919"
+      ],
+      [
+        2,
+        772,
+        "2ef6f403a8451e216af44158",
+        "b8c659d17c722bf848065bec",
+        "c42c3f992ef65b98b14e2f505837a6a31516c00a1afabd0607aa6d70362ca6fd"
+      ],
+      [
+        3,
+        851,
+        "0c6749b920bff1e1efe47ffb",
+        "b6f20784b381c75d715f4fda",
+        "4365b3c5a82da7f8818c11ef5fd494c4890c17c4c3e27948dc290a9ac2f08131"
+      ],
+      [
+        0,
+        406,
+        "4371189e11d9fd29bb548ab9",
+        "deef3df529e0bb57658b973b",
+        "2e3f91b350eaef1b23c2d4ee14c513b2158a106bff7ed6c249b58e2cf89367f4"
+      ],
+      [
+        1,
+        251,
+        "df088984da13131f8332ee0f",
+        "b9023e5546b239cacb2aaa3c",
+        "6cd4976519943bdc84677396a6e2942e9816ae87e56fc72943914e147f9b6e1e"
+      ],
+      [
+        2,
+        481,
+        "2ffba859a154f50c3c99ffb3",
+        "c0b7baf82f36f5304488bac9",
+        "ed35dbd746e6efe630908bc93ea0659cc4c4cd10cd9c1c1ccc336fb2012cb5dd"
+      ],
+      [
+        3,
+        575,
+        "e27ab37f512fe42e35771d61",
+        "2113ea5923fcbbe1b57b4283",
+        "d02d4d5533fbcab414bfc49e4896182cd40e173dfa6316e39a2b418e902ae826"
+      ],
+      [
+        0,
+        1160,
+        "bdb47b52ba05cb668145dd4c",
+        "deef3df529e0bb57658b973b",
+        "2e3f91b350eaef1b23c2d4ee14c513b2158a106bff7ed6c249b58e2cf89367f4"
+      ],
+      [
+        1,
+        1293,
+        "a74d63f431342094797b9bbe",
+        "4a86269faf4c98baff4c1428",
+        "f0161129a0b12199cbd541c0b406015976bbf13af728ecb767c63c5ca8c8b34b"
+      ],
+      [
+        2,
+        1281,
+        "8d8895ee21c6ee18404172b5",
+        "c0b7baf82f36f5304488bac9",
+        "ed35dbd746e6efe630908bc93ea0659cc4c4cd10cd9c1c1ccc336fb2012cb5dd"
+      ],
+      [
+        3,
+        1276,
+        "c8810b092b27690392cad5a9",
+        "b6f20784b381c75d715f4fda",
+        "4365b3c5a82da7f8818c11ef5fd494c4890c17c4c3e27948dc290a9ac2f08131"
+      ],
+      [
+        0,
+        2250,
+        "a45d9a9e64dca3fa169c2fe8",
+        "ab86fb7b5942dc0fec762eae",
+        "d81530779b15be6bdfe4935a7a802102e3e3883823b29fefd40a2131e50fd515"
+      ],
+      [
+        1,
+        2382,
+        "f600e541f7407b64454f6476",
+        "1124189363e76609da182dd9",
+        "b50e9e8d6831fdd4481179c1ce2f962065ef508c5d358045cfe9d26cc3547dad"
+      ],
+      [
+        2,
+        2361,
+        "26ce3d4a0720552e80cf6b50",
+        "1cd5354ade9ab9f323a51851",
+        "cbedd58789f8211e0c0435637d9c71750d5aa2ae3216b354ec03b6630c8caa78"
+      ],
+      [
+        3,
+        2501,
+        "21e561c0eed36ae4922c4d1e",
+        "6cd3937ba18d64e72223222a",
+        "407c3d5eb11fd5b33bd2a6dea73a37415a99d7e72f0cc291074de29b1c63c37c"
+      ],
+      [
+        0,
+        54,
+        "18f3433db8a2a775d06bae87",
+        "27d5b81d739f969e40c72b6c",
+        "408c455fb617e5320060d643ef80ec2035d4e98600659cc3deb5a1e85482bf76"
+      ],
+      [
+        1,
+        246,
+        "38380641d20d14534dab5a92",
+        "2326da7ccacd3ebc75d80847",
+        "000a33b33f0beeee61ad6bc3f11f362fd5d9c6d8ecf7a7627575d9ebc775e121"
+      ],
+      [
+        2,
+        278,
+        "74e708a5e9fbbcd04da6967e",
+        "ed121db31d749647d70741c4",
+        "7c961c34d695eb9099bdabaf55dfe7c856665830c84ca2555affd2788d70a8a3"
+      ],
+      [
+        3,
+        145,
+        "cae784696af3cf8cd891c35a",
+        "1899fe54c51e24a41d5f9e32",
+        "747b653b2ca1feeae8f3bd994880ce743730993ea5ce4bd003623e877f26b3bd"
+      ],
+      [
+        0,
+        1626,
+        "dd11837141a30d874ebbbfaa",
+        "ea9cba2814bc166f3682f3f5",
+        "501105aff4e1897d96cac0d0ee69fc702ad209e317511807e27df8b421ae1f2a"
+      ],
+      [
+        1,
+        1529,
+        "8a7e37b76fce5621e649e260",
+        "c524077b0c23006f28fc0676",
+        "65b4e812d49c1bc043dd16e4226442779ebaaf106dca39030d9a8576460bc091"
+      ],
+      [
+        2,
+        1853,
+        "3d3ee18139056aa3780572cd",
+        "fa09aa4ade871c1c6be3dd8c",
+        "c12cdf642eb5c7b4fd04e4d3b55870f592770742ee5434ad8f80eda6168c9654"
+      ],
+      [
+        3,
+        1653,
+        "5255fe54d7f25fad4dee8fa3",
+        "e98ded151f64a036c74c8723",
+        "ea2ad0a67ceabe915bc4744e8231bf7fe71bddb74ff8c67eae6c821ff82078a4"
+      ],
+      [
+        0,
+        1898,
+        "72e38c9dc1771549ddadfa2d",
+        "37019e399ec681a85232a74d",
+        "4a9ad21a85fb54b86467ff68578d0f4c9cc2283c97b30b5c8354c44c0787e795"
+      ],
+      [
+        1,
+        1936,
+        "f9c5d9442c33e60fdea159dc",
+        "dce4d5296803e4c5f725d4a2",
+        "b1ccac2ba12f1ce7794726f96128cfb823f3a74ea23654770f9728a234cc94aa"
+      ],
+      [
+        2,
+        2062,
+        "5bf8dbcd2907416e5336387b",
+        "1572f5323d9a86576041d3a0",
+        "39b7614f319c3b3c9581908bf720453649275e6eeee30fca6ad5a3ad961a6669"
+      ],
+      [
+        3,
+        2130,
+        "3f4a813eaed933c153a65506",
+        "548868424a82f83672013540",
+        "7cec1b8e949f9173624c31c63f925b50a8dfd44a5e8dc61197038a4cf27af7f9"
+      ],
+      [
+        0,
+        757,
+        "4371189e11d9fd29bb548ab9",
+        "deef3df529e0bb57658b973b",
+        "2e3f91b350eaef1b23c2d4ee14c513b2158a106bff7ed6c249b58e2cf89367f4"
+      ],
+      [
+        1,
+        648,
+        "df088984da13131f8332ee0f",
+        "b9023e5546b239cacb2aaa3c",
+        "6cd4976519943bdc84677396a6e2942e9816ae87e56fc72943914e147f9b6e1e"
+      ],
+      [
+        2,
+        829,
+        "3056e4dc72ee590432cfb18c",
+        "1cd5354ade9ab9f323a51851",
+        "cbedd58789f8211e0c0435637d9c71750d5aa2ae3216b354ec03b6630c8caa78"
+      ],
+      [
+        3,
+        795,
+        "5255fe54d7f25fad4dee8fa3",
+        "e98ded151f64a036c74c8723",
+        "ea2ad0a67ceabe915bc4744e8231bf7fe71bddb74ff8c67eae6c821ff82078a4"
+      ],
+      [
+        0,
+        301,
+        "53a7516571412a2f46a27cbf",
+        "9b6927b6ef03460ab055141e",
+        "d116842e01703fbea595511db813a3816c8d9f2302b4e979ebec4f15b7a750a2"
+      ],
+      [
+        1,
+        462,
+        "b1f4bb69d256a05f693838de",
+        "2326da7ccacd3ebc75d80847",
+        "000a33b33f0beeee61ad6bc3f11f362fd5d9c6d8ecf7a7627575d9ebc775e121"
+      ],
+      [
+        2,
+        612,
+        "cbd2a0514d53226c5d09e17a",
+        "ed121db31d749647d70741c4",
+        "7c961c34d695eb9099bdabaf55dfe7c856665830c84ca2555affd2788d70a8a3"
+      ],
+      [
+        3,
+        557,
+        "dbc9464b424cdc9b771b92d0",
+        "6e811394c4ff9a43ae23515d",
+        "533340bd717874417ec05cd3d626b05c9464795440da917ce21e8a0a6fc50f72"
+      ],
+      [
+        0,
+        1258,
+        "eb464b4a1bfc285c9e5b4a71",
+        "ea9cba2814bc166f3682f3f5",
+        "501105aff4e1897d96cac0d0ee69fc702ad209e317511807e27df8b421ae1f2a"
+      ],
+      [
+        1,
+        1124,
+        "028e7e9c17cccc6596bbb926",
+        "6f6793ee550419a4a79dcb6a",
+        "02feb7104ff3af12f1247c461997f1113686f704fb702cd3280d6bfba56e6f71"
+      ],
+      [
+        2,
+        1185,
+        "d311de223fce16ece5dda115",
+        "b8c659d17c722bf848065bec",
+        "c42c3f992ef65b98b14e2f505837a6a31516c00a1afabd0607aa6d70362ca6fd"
+      ],
+      [
+        3,
+        1228,
+        "faca3463076376a74e672c64",
+        "e98ded151f64a036c74c8723",
+        "ea2ad0a67ceabe915bc4744e8231bf7fe71bddb74ff8c67eae6c821ff82078a4"
+      ],
+      [
+        0,
+        2242,
+        "b846abc0bb7c61e4a586c7d4",
+        "deef3df529e0bb57658b973b",
+        "2e3f91b350eaef1b23c2d4ee14c513b2158a106bff7ed6c249b58e2cf89367f4"
+      ],
+      [
+        1,
+        2516,
+        "88b1d32383117c2b9da834ec",
+        "2326da7ccacd3ebc75d80847",
+        "000a33b33f0beeee61ad6bc3f11f362fd5d9c6d8ecf7a7627575d9ebc775e121"
+      ],
+      [
+        2,
+        2585,
+        "1789ae61b89b5a20dbfad95c",
+        "ed121db31d749647d70741c4",
+        "7c961c34d695eb9099bdabaf55dfe7c856665830c84ca2555affd2788d70a8a3"
+      ],
+      [
+        3,
+        2293,
+        "5322a93141191ec7dffc33f0",
+        "e98ded151f64a036c74c8723",
+        "ea2ad0a67ceabe915bc4744e8231bf7fe71bddb74ff8c67eae6c821ff82078a4"
+      ],
+      [
+        0,
+        76,
+        "e30db018d484fc1dd305b139",
+        "deef3df529e0bb57658b973b",
+        "2e3f91b350eaef1b23c2d4ee14c513b2158a106bff7ed6c249b58e2cf89367f4"
+      ],
+      [
+        1,
+        218,
+        "f7e2220b7eef1273a3c2753c",
+        "6f6793ee550419a4a79dcb6a",
+        "02feb7104ff3af12f1247c461997f1113686f704fb702cd3280d6bfba56e6f71"
+      ],
+      [
+        2,
+        267,
+        "59fa5b4bbc89c3dcf830c2ab",
+        "b8c659d17c722bf848065bec",
+        "c42c3f992ef65b98b14e2f505837a6a31516c00a1afabd0607aa6d70362ca6fd"
+      ],
+      [
+        3,
+        253,
+        "bca5e68ea0f7e445d9e00f55",
+        "6e811394c4ff9a43ae23515d",
+        "533340bd717874417ec05cd3d626b05c9464795440da917ce21e8a0a6fc50f72"
+      ],
+      [
+        0,
+        1514,
+        "4371189e11d9fd29bb548ab9",
+        "deef3df529e0bb57658b973b",
+        "2e3f91b350eaef1b23c2d4ee14c513b2158a106bff7ed6c249b58e2cf89367f4"
+      ],
+      [
+        1,
+        1782,
+        "6298533e7bcfb83e40779a77",
+        "35b19ffab1fe08c6457ebd73",
+        "c838e04306b82002976ee1b73da8a9d0f2d09cd7e51442e899862c51e19b0da9"
+      ],
+      [
+        2,
+        1546,
+        "832ab48ec476807c767e8985",
+        "977efe1216bee72bb4e9fa9e",
+        "5a8f40221c0b59dfaa1061b36a49d4b10b0b47ffb82a1ac0b10080a2aa466ec4"
+      ],
+      [
+        3,
+        1675,
+        "0c6749b920bff1e1efe47ffb",
+        "b6f20784b381c75d715f4fda",
+        "4365b3c5a82da7f8818c11ef5fd494c4890c17c4c3e27948dc290a9ac2f08131"
+      ],
+      [
+        0,
+        1933,
+        "eab140452a8f84c4e743b236",
+        "43dc97eceb55e71c7452245d",
+        "4325506d404651c1c2a8db8274efb560cdbd96a8e293f091e73afb980655a08d"
+      ],
+      [
+        1,
+        2016,
+        "9c56a8b22a15f3e54a48889c",
+        "00a97f37aa288a4587025ef5",
+        "dd35503d9a0aec9171485fa7819efa48185018b3c14648dfb929b008dccede0e"
+      ],
+      [
+        2,
+        2146,
+        "7c4725b6fe40e5a6c0f0aca9",
+        "b6493b15f0f21e8030d1f1d0",
+        "18047f7962d0136cb76cedddaa840655edbb8291fac135beab6f48e4e29006f5"
+      ],
+      [
+        3,
+        2191,
+        "3c0ffce270cfd47b4f9911f3",
+        "ce9d4b11a90ab68ddd921dc5",
+        "366e3b40def0243ca70e7655482aa8d5ec360c5369c36e2ff18dc0a96759a6df"
+      ]
+    ]
+  },
+  "robotwin": {
+    "rows": [
+      [
+        5,
+        "a0b7673e6ef842738999acbccaaa3d01f86d62a147bb8387cb92163218db48ac",
+        "f0cc725a3cacb4182ee27b39f04139213af78fa2480f100f2abbf2ab0b83cd44",
+        "7c91397a1681dc7281d5f6ca85cecb60b2a3ce3c93915bebd176d56c8907dead"
+      ],
+      [
+        4,
+        "f69a1ad4f1b483ab0dd82d8bad872e12047ed8d898f1fa4058de9e382ddeef49",
+        "46cc55f23d3224ff3bbdd5958b90d23fba6f2dbda0ac72471e0c5744697e0424",
+        "09385606294ccfd2f42ff35ad36151eac856353988a7857072dfb30a6ae65a2e"
+      ],
+      [
+        49,
+        "035e108a861f94f61369ba2221431e123b7ac231e8de683d8bf38090bf021f9a",
+        "05d97ea19651a875e7b7fff73e21aebc0dfe69c62620db5ad64c3aa7870d90d5",
+        "c3f81304552cdb5f3970e1e6ca9b68213e21a70315dc3664c15b58b8b61eb0d5"
+      ],
+      [
+        37,
+        "69274cf09aa1d4ba51469621461683b5225b8f98cf7837f821e848196ce51f9c",
+        "7062168b216b2a5a6f575741ff834a07f88bca17ea885cd372460eb4d5a8bf82",
+        "89d2b585140292d5b1aeeaca2db2d769ba36d18f377cc8137e2b54ba049ca84f"
+      ],
+      [
+        27,
+        "424bbd61f990ebfffb283eb152d17103c2a990edd20f68229203a96a2fd4d581",
+        "95de3567883298db94e311e4c363f5474a9a7545dcbd55751b273f4e0523d86e",
+        "cb0e958548b0fa76f8a7be95abe113b8e50a7c5cacc01ed64bb499c98789b5df"
+      ],
+      [
+        30,
+        "369bf399d0fd6a2687abb7d80b8feb6101c8b5405d33f9de63bbbdaaea7b73d0",
+        "2b839baba447bc28528533e585445ca090ffa776414e41063d00f97e69fcee90",
+        "0e661530d7a0f20097296ef08203c8b78bf81177d36e125870375a6a9bd25513"
+      ],
+      [
+        34,
+        "719cf84ebf997b8d15d0ef9f997d439da62d64067a292b6008433da3536a0216",
+        "8411896081df6efc4a895dbe1a4813becfa812ee429286fc7b756212e2fee733",
+        "5b35da4a10e1f48a61703e25c975e5ff74f40d1e53a4460ee94e6bc98be09ed7"
+      ],
+      [
+        32,
+        "541e5e89582b05f4a82f19712c6a2ad6fd884d8f98bb041072009784fbdf633e",
+        "f2f55311cc540b79d50a767c4d07cd238e1c17ebdc23ef46bde5a31065baf7a2",
+        "999ef9e436ca822eb64ba02711520facbd82bc3c976cf58f4b991c8b0c2ab3bd"
+      ],
+      [
+        23,
+        "9f24e5ac98146babe93c68cb46baaf1d7bf21e38dbfc7c0b29e7020ae764e7f0",
+        "c72a58e58e33b7179406018ed480be9dd7305b7f42a4f1105658d587b533d88d",
+        "2e0f61554bcd5de855e706dc199a85c03787b4b73155fb5bafe2d77ff70a30fc"
+      ],
+      [
+        25,
+        "7a288f27f61e96fe905d5cfb80eb0a4fd8e490c829f2f02149951266012a3aee",
+        "096eb4b5b1ceda0c3d724058e6088e3387d249d9a6c630d9bef3c0b12828cfc6",
+        "83f566cc7b8d03b65c569847ca9c8938fca5fab279c574dd25538e5ea94acbf2"
+      ],
+      [
+        11,
+        "ea838bb2502199610eea6cc058a4ba5fc7abb01c3d8ee0705c44854ddca20186",
+        "a82cfb64ee7d642b2b8c1da7cd9a0fcad522574782575653e1e89e740ab7afe5",
+        "615eab874c9391f5c0f7b9d038b01481f96d9fd656d32de7732d9a6b217f9180"
+      ],
+      [
+        35,
+        "a5db7c65db15c2273d1f9e99fab8fc00533a27b740a45161c9402d43b8aa6824",
+        "37fe85c95f87ac30506a597bfcd01064265cf0c09a8adb8fc5a91f54859f6d12",
+        "1ce538ba2950c72c403db8ff10c9d3502cb31a7d41bd288dca45c30560e2db2d"
+      ],
+      [
+        13,
+        "c2b7aa7bf4e896afc392a8cf1ac107b6982088a459c716de005a3412fcdedd6d",
+        "69b41ecebdbc2c9fb8492b571505a1468116e4b1c588b1f0f2d10d8690179eb0",
+        "a1ef587685fb093aa15f3ebe1c7512bbd9ea6199bf305e64b2ccef08283a0c92"
+      ],
+      [
+        45,
+        "4e92a679cb5be4ef87a1b842432c930560a2c9b539a4cbcee0161e2b2112f526",
+        "0229ae6057d5304c9aa145b8925fb5ec31c358392ebbe3c26b144d096d18a498",
+        "11da15948aba1f09036214fc4c88800159e338f97db1517baee08303a6af49b1"
+      ],
+      [
+        47,
+        "3e3217c277d84a0838739d55a0061a9acb3315240b5a99c6607d9637ea719637",
+        "89cd4827e78dde5928ce35a49dc850d1cef9cadbb80efa90181564cb383c129c",
+        "0af3b8e85518706abbc66e0dae6d798051e7183496bf3a66c5eb5778b3af6b0c"
+      ],
+      [
+        36,
+        "9e9b29eaca488f41617127070add87f33900c37db0d286a4c4b08e2138cbfc6f",
+        "f325857f6e9fc110f397cf9fed23d0ac3e3c78d156a301e59b38b86a2c69948d",
+        "8bafe17b6e8e231165b359c21834d31f065d97fe04c3081896df6b395cc70d89"
+      ]
+    ]
+  }
+}

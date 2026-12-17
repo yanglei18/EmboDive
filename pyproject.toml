@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools==79.0.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "embodive"
+version = "0.1.0.dev2+rt1.oss2.libero"
+description = "EmboDive shared decision core for LIBERO (development candidate)"
+readme = "README.md"
+license = "Apache-2.0 AND CC-BY-4.0"
+classifiers = ["Private :: Do Not Upload"]
+license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md", "LICENSES/CC-BY-4.0.txt"]
+requires-python = ">=3.10,<3.12"
+dependencies = [
+    "numpy==1.26.4",
+    "scipy>=1.13.1,<=1.15.3",
+    "opencv-python==4.10.0.84",
+    "PyYAML>=6.0,<7",
+]
+
+[project.optional-dependencies]
+sim = [
+    "scipy==1.13.1",
+    "mujoco==3.2.7",
+    "robosuite==1.4.1",
+    "numba==0.60.0",
+    "bddl==1.0.1",
+    "gym==0.25.2",
+    "PyOpenGL>=3.1.6,<=4.0.0",
+    "matplotlib>=3.7,<3.12",
+    "cloudpickle>=2,<4",
+    "easydict>=1.9,<2",
+    "future==1.0.0",
+    "setuptools>=70.1,<81",
+]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+embodive-run = "embodive.runner:main"
+embodive-evaluate = "embodive.evaluation:main"
+
+[tool.setuptools.packages.find]
+include = ["embodive", "embodive.*"]
+
+[tool.setuptools.package-data]
+"embodive.benchmarks" = ["*.json"]
+"embodive.adapters.libero" = ["*.json"]
+"embodive.extensions" = ["v_*/*.json", "v_*/*.py"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"

@@ -1,0 +1,21 @@
+{
+  "robotwin": "ea8b21121ebb3cd201ff5b3fe361944ac94eda3f",
+  "config": "demo_clean",
+  "config_sha": "3acfcd508078a51e3a48fd7e2f6e61c1b9a6ced0cc44dedd149b55114248e2ab",
+  "limits_sha": "41c62bd26184977bae45aee555edd0cc21de5cddf560c2595921fc23a1e3b551",
+  "substeps": 10,
+  "urdf_sha": "097c59fb19a7b482249c6097df8319586ea7cfd268c015516f103b289a7e761a",
+  "assets": {
+    "embodiments.zip": {
+      "bytes": 219859313,
+      "sha256": "6b87d7d55e106d8ff25917e0538eb1e177fc549280e8a742a8cec3cb9f953fc6",
+      "revision": "c15cc97be71e35244b6605d2d84c187f8565cc4d"
+    },
+    "objects.zip": {
+      "bytes": 3737778549,
+      "sha256": "6aa56b3cf1e1064f7c809308144da36b00815f8b137fef2d7e4de856f8becf27",
+      "revision": "c15cc97be71e35244b6605d2d84c187f8565cc4d"
+    }
+  },
+  "rig_sha": "a4f043d2d4b44cca5ec47fb498a3194da3f87ff9530dcbfdcee1539a44423d57"
+}

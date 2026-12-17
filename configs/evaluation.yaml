@@ -1,0 +1,9 @@
+# The CLI selects the benchmark, preset and task.
+# Set EMBODIVE_BASE_URL at runtime only. Use EMBODIVE_ROBOTWIN_GPU for native RoboTwin.
+model:
+  name: Qwen3.8-27B-UD-Q4_K_M
+  timeout_s: 45
+paths:
+  data_root: ./data
+  output_root: ./outputs
+  # calibration: ./data/calibration.npz
