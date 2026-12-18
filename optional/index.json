@@ -90,7 +90,7 @@
     },
     "README.md": {
       "input": "README.md",
-      "sha256": "5a3a7dc0496c95f9af5630cbc80a590419a79dd75377f6272aa0235b0784cad9",
+      "sha256": "4cffc848d712acd5fe58976a3e80ffcb32f6f6e383415b9e95889fca4d573367",
       "requires": []
     },
     "THIRD_PARTY_NOTICES.md": {
@@ -605,7 +605,7 @@
     },
     "README.zh-CN.md": {
       "input": "README.zh-CN.md",
-      "sha256": "ccc52ec23f5b60f608da99296a762656c225cfa68cc0f21b4fa40de45df3f94f",
+      "sha256": "9c82014d9d20590e6b18962d5347b8c8242a80af01f7f559dd37686887d9c096",
       "requires": []
     },
     "docs/media/embodive-replay.gif": {

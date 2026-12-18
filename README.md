@@ -22,15 +22,19 @@
 
 **EmboDive** lets a robot start moving while a local language model is still planning. In this [LIBERO-Pro replay](https://yanglei18.github.io/EmboDive-Project/#experience), the arm can reach above the bowl as soon as the model identifies it. The controller waits for a valid, complete plan before grasping, then checks the grip with a short lift.
 
-<table>
-  <tr>
-    <td width="33%" align="center"><a href="https://yanglei18.github.io/EmboDive-Project/#pace"><img src="docs/media/stream.gif" width="100%" alt="A LIBERO-Pro arm reaches toward the bowl as the plan streams in"><br><b>Streaming execution ↗</b></a></td>
-    <td width="33%" align="center"><a href="https://yanglei18.github.io/EmboDive-Project/#verification"><img src="docs/media/lift.gif" width="100%" alt="The v6 controller lifts the bowl to check its grip in LIBERO-Pro"><br><b>Grasp verification ↗</b></a></td>
-    <td width="33%" align="center"><a href="https://yanglei18.github.io/EmboDive-Project/#tasks"><img src="docs/media/stack.gif" width="100%" alt="MuJoCo replay of recorded RoboTwin arm motion during block stacking"><br><b>Dual-arm replay ↗</b></a></td>
-  </tr>
-</table>
+## Video demos
 
-The first two clips show LIBERO-Pro simulations. In the third, MuJoCo replays recorded RoboTwin arm movements and simulates the blocks. Select a clip to see the full sequence or [explore the eight-task gallery](https://yanglei18.github.io/EmboDive-Project/#library).
+<p align="center">
+  <a href="https://yanglei18.github.io/EmboDive-Project/assets/video/streaming.mp4"><img src="docs/media/stream.gif" width="32%" alt="Play streaming execution. The arm reaches for the bowl as the plan arrives."></a>
+  <a href="https://yanglei18.github.io/EmboDive-Project/assets/video/bowl-comparison.mp4"><img src="docs/media/lift.gif" width="32%" alt="Play the grasp comparison. On the left v5 releases the bowl, while on the right v6 tests its grip."></a>
+  <a href="https://yanglei18.github.io/EmboDive-Project/assets/video/dual-arm.mp4"><img src="docs/media/stack.gif" width="32%" alt="Play the dual-arm replay. The right arm moves the red block and the left stacks the green block."></a>
+</p>
+
+- [**▶ Streaming execution** · 8.5 s](https://yanglei18.github.io/EmboDive-Project/assets/video/streaming.mp4) — The arm starts moving while the plan is still streaming. [Compare start times](https://yanglei18.github.io/EmboDive-Project/#pace)
+- [**▶ Grasp verification** · 11.0 s](https://yanglei18.github.io/EmboDive-Project/assets/video/bowl-comparison.mp4) — On the left, v5 releases the bowl. On the right, v6 lifts it to test the grip. [Inspect the grasp](https://yanglei18.github.io/EmboDive-Project/#verification)
+- [**▶ Dual-arm stacking** · 11.7 s](https://yanglei18.github.io/EmboDive-Project/assets/video/dual-arm.mp4) — The right arm centers the red block and the left stacks the green block on top. [Follow both arms](https://yanglei18.github.io/EmboDive-Project/#tasks)
+
+The first two clips show LIBERO-Pro simulations. In the third, MuJoCo replays recorded RoboTwin joint movements and simulates the blocks. [Explore more tasks](https://yanglei18.github.io/EmboDive-Project/#library)
 
 [Quickstart](#quickstart) · [Benchmarks](#benchmarks) · [One live episode](#one-live-episode) · [Reproducibility](#reproducibility) · [Code map](#code-map)
 

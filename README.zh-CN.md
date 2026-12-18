@@ -22,15 +22,19 @@
 
 **EmboDive** 让机器人在本地语言模型生成计划时就开始移动。在这段 [LIBERO-Pro 仿真回放](https://yanglei18.github.io/EmboDive-Project/#experience)中，模型一旦指明目标，机械臂就可以先移到碗的上方。控制器确认完整计划有效后才会抓取，再通过一次短距离试提判断是否抓稳。
 
-<table>
-  <tr>
-    <td width="33%" align="center"><a href="https://yanglei18.github.io/EmboDive-Project/#pace"><img src="docs/media/stream.gif" width="100%" alt="LIBERO-Pro 机械臂在接收计划的同时移向碗"><br><b>流式执行 ↗</b></a></td>
-    <td width="33%" align="center"><a href="https://yanglei18.github.io/EmboDive-Project/#verification"><img src="docs/media/lift.gif" width="100%" alt="LIBERO-Pro 中的 v6 控制器试提碗，确认夹爪是否抓稳"><br><b>抓取验证 ↗</b></a></td>
-    <td width="33%" align="center"><a href="https://yanglei18.github.io/EmboDive-Project/#tasks"><img src="docs/media/stack.gif" width="100%" alt="MuJoCo 回放 RoboTwin 双臂叠方块时的关节运动"><br><b>双臂回放 ↗</b></a></td>
-  </tr>
-</table>
+## 视频演示
 
-前两段来自 LIBERO-Pro 仿真。第三段由 MuJoCo 回放 RoboTwin 双臂动作并重新模拟方块运动。点击动图查看完整演示，或[浏览任务集](https://yanglei18.github.io/EmboDive-Project/#library)。
+<p align="center">
+  <a href="https://yanglei18.github.io/EmboDive-Project/assets/video/streaming.mp4"><img src="docs/media/stream.gif" width="32%" alt="播放流式执行视频，机械臂在计划生成时向碗移动"></a>
+  <a href="https://yanglei18.github.io/EmboDive-Project/assets/video/bowl-comparison.mp4"><img src="docs/media/lift.gif" width="32%" alt="播放抓取验证对比，左侧 v5 松爪，右侧 v6 试提碗"></a>
+  <a href="https://yanglei18.github.io/EmboDive-Project/assets/video/dual-arm.mp4"><img src="docs/media/stack.gif" width="32%" alt="播放双臂叠放回放，右臂移动红块，左臂叠放绿块"></a>
+</p>
+
+- [**▶ 流式执行** · 8.5 秒](https://yanglei18.github.io/EmboDive-Project/assets/video/streaming.mp4)　机械臂在计划生成时就开始移动。[对比串行执行](https://yanglei18.github.io/EmboDive-Project/#pace)
+- [**▶ 抓取验证** · 11.0 秒](https://yanglei18.github.io/EmboDive-Project/assets/video/bowl-comparison.mp4)　左侧的 v5 松开夹爪，右侧的 v6 试提碗，检查是否抓稳。[查看动作分解](https://yanglei18.github.io/EmboDive-Project/#verification)
+- [**▶ 双臂叠放** · 11.7 秒](https://yanglei18.github.io/EmboDive-Project/assets/video/dual-arm.mp4)　右臂将红块移到中央，左臂将绿块叠在上方。[查看双臂轨迹](https://yanglei18.github.io/EmboDive-Project/#tasks)
+
+前两段来自 LIBERO-Pro 仿真。第三段由 MuJoCo 回放 RoboTwin 双臂关节运动并重新模拟方块运动。[浏览更多任务](https://yanglei18.github.io/EmboDive-Project/#library)
 
 [快速开始](#快速开始) · [四个基准](#四个基准) · [运行一个闭环回合](#运行一个闭环回合) · [复现与排错](#复现与排错) · [代码导读](#代码导读)
 
