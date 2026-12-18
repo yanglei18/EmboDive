@@ -1,13 +1,23 @@
 <h1 align="center">
-  <a href="https://yanglei18.github.io/EmboDive-Project/"><img src="docs/media/embodive-replay.gif" width="100%" alt="EmboDive: Turning a Locally Deployed LLM into a Real-Time Robot-Use Agent。仿真机械臂抓取碗、试提并放到盘上。"></a>
+  <a href="https://yanglei18.github.io/EmboDive-Project/"><img src="docs/media/embodive-replay.gif" width="100%" alt="EmboDive: Turning a Locally Deployed VLM into a Real-Time Robot-Use Agent。仿真机械臂抓取碗、试提并放到盘上。"></a>
 </h1>
+
+<p align="center">
+  <strong>Lei&nbsp;Yang<sup>1</sup> &nbsp; Haibao&nbsp;Yu<sup>2</sup> &nbsp; Jiangtao&nbsp;Su<sup>1</sup> &nbsp; Ziying&nbsp;Song<sup>1</sup> &nbsp; Zirui&nbsp;Li<sup>1</sup><br>
+  Yangang&nbsp;Ren<sup>1</sup> &nbsp; Haozhuang&nbsp;Chi<sup>1</sup> &nbsp; Heye&nbsp;Huang<sup>3</sup> &nbsp; Chen&nbsp;Lv<sup>1</sup></strong>
+</p>
+
+<p align="center">
+  <sup>1</sup> Nanyang Technological University &nbsp;·&nbsp; <sup>2</sup> The University of Hong Kong<br>
+  <sup>3</sup> Korea Advanced Institute of Science and Technology
+</p>
 
 <p align="center">
   <a href="https://yanglei18.github.io/EmboDive-Project/"><b>项目主页</b></a> &nbsp;·&nbsp;
   <a href="https://yanglei18.github.io/EmboDive-Project/assets/video/hero-bowl.mp4"><b>▶ 播放视频</b></a> &nbsp;·&nbsp;
   <a href="https://yanglei18.github.io/EmboDive-Project/#results"><b>实验结果</b></a> &nbsp;·&nbsp;
   <a href="README.md">English</a><br>
-  技术报告 <code>Coming Soon</code>
+  <a href="https://yanglei18.github.io/EmboDive-Project/EmboDive.pdf"><b>技术报告（PDF）</b></a>
 </p>
 
 **EmboDive** 让机器人在本地语言模型生成计划时就开始移动。在这段 [LIBERO-Pro 仿真回放](https://yanglei18.github.io/EmboDive-Project/#experience)中，模型一旦指明目标，机械臂就可以先移到碗的上方。控制器确认完整计划有效后才会抓取，再通过一次短距离试提判断是否抓稳。
@@ -211,6 +221,21 @@ Pro 专用入口 `embodive-run --task libero_goal_lan-08` 默认写入 `outputs/
 
 ```bash
 python -m pytest -q
+```
+
+## 引用
+
+```bibtex
+@misc{yang2026embodive,
+  title  = {{EmboDive: Turning a Locally Deployed VLM
+             into a Real-Time Robot-Use Agent}},
+  author = {Yang, Lei and Yu, Haibao and Su, Jiangtao and
+            Song, Ziying and Li, Zirui and Ren, Yangang and
+            Chi, Haozhuang and Huang, Heye and Lv, Chen},
+  year   = {2026},
+  howpublished = {Technical report},
+  url    = {https://yanglei18.github.io/EmboDive-Project/EmboDive.pdf}
+}
 ```
 
 ## 许可与归属
