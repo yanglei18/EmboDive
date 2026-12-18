@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="302" viewBox="0 0 900 302" role="img" aria-labelledby="title desc">
+  <title id="title">The first 580 milliseconds of LIBERO-Pro Spatial 08</title>
+  <desc id="desc">The gripper starts centering at 72 ms, before the first token at 342 ms. The plan completes at 580 ms. Each tick on the lower track marks one recorded control step.</desc>
+  <defs>
+    <linearGradient id="night" x2=".97" y2=".45"><stop stop-color="#050c16"/><stop offset="1" stop-color="#0d1e32"/></linearGradient>
+    <linearGradient id="blue"><stop stop-color="#15508a"/><stop offset="1" stop-color="#246e99"/></linearGradient>
+    <linearGradient id="teal"><stop stop-color="#0b4748"/><stop offset="1" stop-color="#10665f"/></linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".85" fill="#69bbff" opacity=".15"/></pattern>
+  </defs>
+  <rect width="900" height="302" rx="18" fill="url(#night)"/>
+  <rect width="900" height="302" rx="18" fill="url(#dots)"/>
+  <g font-family="Arial,Helvetica,'PingFang SC','Microsoft YaHei',sans-serif" fill="#ebf6ff">
+    <g stroke="#2c4157" stroke-dasharray="3 5">
+      <path d="M144 102v128"/>
+      <path d="M266.4 102v128"/>
+      <path d="M388.8 102v128"/>
+      <path d="M511.2 102v128"/>
+      <path d="M633.7 102v128"/>
+      <path d="M756.1 102v128"/>
+      <path d="M854 102v128"/>
+    </g>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+      <path stroke="#7dcfff" d="M30 138v-5m5 11v-17m5 20v-23m5 16v-9m5 7v-6"/>
+      <path stroke="#65e8cd" d="M31 207v-10l5-6h8l5 6v10m-18 0h4m14 0h-4m-5-16v-5"/>
+    </g>
+    <g font-size="18" font-weight="600">
+      <text x="60" y="142">Model</text>
+      <text x="60" y="205">Gripper</text>
+    </g>
+    <rect x="144" y="115" width="710" height="42" rx="6" fill="#132e4c" stroke="#2e587f"/>
+    <path d="M562.7 115H848q6 0 6 6v30q0 6-6 6H562.7Z" fill="url(#blue)"/>
+    <text x="256" y="142" fill="#b3d6fa" font-size="18">Processing the instruction</text>
+    <text x="580.7" y="142" font-size="18">Streaming the plan</text>
+    <path d="M144 199h88.1" stroke="#4d6377" stroke-width="2" stroke-dasharray="4 5"/>
+    <rect x="232.1" y="178" width="621.9" height="42" rx="6" fill="url(#teal)" stroke="#298376"/>
+    <text x="253.1" y="204" font-size="18" fill="#c1fff2">Open-gripper motion</text>
+    <g stroke="#81f7de" stroke-width="2">
+      <path d="M232.1 210v10"/><path d="M293.3 210v10"/><path d="M355.8 210v10"/><path d="M417 210v10"/><path d="M477 210v10"/><path d="M539.4 210v10"/><path d="M600.6 210v10"/><path d="M658.1 210v10"/><path d="M721.8 210v10"/><path d="M781.8 210v10"/><path d="M844.2 210v10"/>
+    </g>
+    <g fill="#66efd5" text-anchor="middle">
+      <text x="232.1" y="51" font-size="34" font-weight="600" letter-spacing="-1">72<tspan font-size="20" dx="5" letter-spacing="0">ms</tspan></text>
+      <text x="232.1" y="79" font-size="18" fill="#c0d3e6">First motion</text>
+      <path d="M232.1 91V178" stroke="#66efd5" stroke-width="1.6" opacity=".72"/>
+      <circle cx="232.1" cy="178" r="10" opacity=".13"/>
+      <circle cx="232.1" cy="178" r="4.5"/>
+    </g>
+    <g fill="#79caff" text-anchor="middle">
+      <text x="562.7" y="51" font-size="34" font-weight="600" letter-spacing="-1">342<tspan font-size="20" dx="5" letter-spacing="0">ms</tspan></text>
+      <text x="562.7" y="79" font-size="18" fill="#c0d3e6">First token</text>
+      <path d="M562.7 91V115" stroke="#79caff" stroke-width="1.6" opacity=".72"/>
+      <circle cx="562.7" cy="115" r="10" opacity=".13"/>
+      <circle cx="562.7" cy="115" r="4.5"/>
+    </g>
+    <g fill="#f4f9ff" text-anchor="end">
+      <text x="854" y="51" font-size="34" font-weight="600" letter-spacing="-1">580<tspan font-size="20" dx="5" letter-spacing="0">ms</tspan></text>
+      <text x="854" y="79" font-size="18" fill="#c0d3e6">Plan complete</text>
+      <path d="M854 91V220" stroke="#f4f9ff" stroke-width="1.6" opacity=".72"/>
+      <circle cx="854" cy="115" r="10" opacity=".13"/>
+      <circle cx="854" cy="115" r="4.5"/>
+    </g>
+    <path d="M30 244H870" stroke="#2c4157"/>
+    <g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" letter-spacing=".8">
+      <circle cx="39" cy="272" r="4.2" fill="#72d9ff"/>
+      <text x="54" y="277" fill="#9ac8e9">LIBERO-PRO   /   SPATIAL 08</text>
+    </g>
+    <text x="862" y="278" text-anchor="end" font-size="17" fill="#c1d5e7">11 control steps<tspan fill="#568699">  ·  </tspan><tspan fill="#65eed5" font-weight="bold">92.4 mm</tspan> displacement</text>
+  </g>
+</svg>

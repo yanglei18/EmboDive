@@ -10,8 +10,12 @@ include configs/libero_pro_v6.yaml
 include docs/media/embodive-replay.gif
 include docs/media/embodive.png
 include docs/media/lift.gif
+include docs/media/link-cite.svg
+include docs/media/link-project.svg
+include docs/media/link-report.svg
 include docs/media/stack.gif
 include docs/media/stream.gif
+include docs/media/streaming.svg
 include embodive/__init__.py
 include embodive/adapters/__init__.py
 include embodive/adapters/libero/__init__.py
