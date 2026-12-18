@@ -608,14 +608,19 @@
       "sha256": "9c82014d9d20590e6b18962d5347b8c8242a80af01f7f559dd37686887d9c096",
       "requires": []
     },
+    "docs/media/brand.svg": {
+      "input": "docs/media/brand.svg",
+      "sha256": "4dc65398abc51480c1967adecaf38599d5e8bacaf0ba2c84c9b3dd416ca3b280",
+      "requires": []
+    },
     "docs/media/embodive-replay.gif": {
       "input": "docs/media/embodive-replay.gif",
-      "sha256": "aa7ef6dd933220fa57f67b06c03a3127d7612cb0cf0947fe0bdb2ea768734cf0",
+      "sha256": "c7a04b9713a86d1deebadb6191356e2d5fef3adfe84ac3a580dc2863ca0947c2",
       "requires": []
     },
     "docs/media/embodive.png": {
       "input": "docs/media/embodive.png",
-      "sha256": "722da06fc3dd1c48aa450e4ba3a3ac86ff29786757e49e9fa28a6be6d246ebd2",
+      "sha256": "b8092a4cc2a6b42b56003c9e7e6ff684e301bb880dc9264dbf2ebd33868401c2",
       "requires": []
     },
     "docs/media/lift.gif": {
@@ -635,7 +640,7 @@
     },
     "docs/media/link-project.svg": {
       "input": "docs/media/link-project.svg",
-      "sha256": "60561adfc53f158a76c6aa67f8d934d3c0ab2fac8352498cecf466c6cef3c078",
+      "sha256": "2f97a75aa2750ff6a004c76644e3461ec453a9d991af34da799df2c8c4a46379",
       "requires": []
     },
     "docs/media/link-report.svg": {

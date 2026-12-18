@@ -7,6 +7,7 @@ include README.zh-CN.md
 include THIRD_PARTY_NOTICES.md
 include configs/evaluation.yaml
 include configs/libero_pro_v6.yaml
+include docs/media/brand.svg
 include docs/media/embodive-replay.gif
 include docs/media/embodive.png
 include docs/media/lift.gif

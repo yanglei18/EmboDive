@@ -1,7 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="106" height="38" viewBox="0 0 106 38" role="img" aria-label="Project">
   <rect x=".5" y=".5" width="105" height="37" rx="18.5" fill="#0a1524" stroke="#34465b"/>
   <g color="#edf6ff" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600">
-    <g transform="translate(16 10)" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"><path d="m0 2 9 5 9-7" stroke="#c0f1ff"/><path d="m2 8 7 4 7-6" stroke="#60dafa"/><path d="m4 14 5 3 5-4" stroke="#339dfa"/></g>
-    <text x="42" y="24" fill="#edf6ff">Project</text>
+    <svg x="13" y="8" width="25" height="22" viewBox="0 0 76 64">
+      <defs>
+        <linearGradient id="ed-arc" gradientUnits="userSpaceOnUse" x1="32" y1="5" x2="42" y2="59">
+          <stop stop-color="#acefff"/>
+          <stop offset=".46" stop-color="#4fcaff"/>
+          <stop offset="1" stop-color="#477aff"/>
+        </linearGradient>
+        <linearGradient id="ed-fold" gradientUnits="userSpaceOnUse" x1="37" y1="17" x2="37" y2="47">
+          <stop stop-color="#245ff5"/>
+          <stop offset=".4" stop-color="#479aff"/>
+          <stop offset=".62" stop-color="#1768e5"/>
+          <stop offset="1" stop-color="#448fff"/>
+        </linearGradient>
+        <linearGradient id="ed-stream" gradientUnits="userSpaceOnUse" x1="1" y1="32" x2="42" y2="32">
+          <stop stop-color="#97ffef"/>
+          <stop offset="1" stop-color="#43e6d6"/>
+        </linearGradient>
+      </defs>
+      <path fill="url(#ed-arc)" fill-rule="evenodd" d="M15 6h38c16.2 0 25.5 11.1 20.8 26S55.4 58 38.6 58H.5L6 47h15l15-30H9.5ZM47 17h4.5c9.1 0 13.3 6.6 10.6 15s-11.2 15-20.6 15H32Z"/>
+      <path fill="url(#ed-fold)" d="M36 17h11L32 47H21Z"/>
+      <path fill="url(#ed-stream)" d="M6.5 26.5h35.75l-5.5 11H1Z"/>
+    </svg>
+    <text x="44" y="24" fill="#edf6ff">Project</text>
   </g>
 </svg>
