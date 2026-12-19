@@ -9,9 +9,7 @@ EmboDive 原创代码采用 [Apache-2.0](LICENSE)。第三方材料分别适用�
 
 上游数据中受许可约束的内容沿用 [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/legalcode.en)，包括其免责声明。EmboDive 选择子集、重排为预设、转换为 JSON、记录任务名、状态索引与步数，并计算校验摘要。Base 有 80 条记录，Pro 有 160 条记录，预设之间有重叠。环境清单记录路径与摘要。原始 BDDL、初始状态、图像、网格、纹理、标定模板及仿真仓库均需另行准备。
 
-## 协议参考和本地可选模块
-
-[OpenDCAI / Robodive](https://github.com/OpenDCAI/Robodive/tree/86b6f09d9f0fffb895a50785054b2e6a49805a0c) 是流式执行、滑落检测及早期评测的研究参考。早期驱动调用过其异步通道、图像缓冲与控制队列，旧版适配器曾使用其后端。保留历史归属与 [Core 选择来源](https://github.com/OpenDCAI/Robodive/blob/86b6f09d9f0fffb895a50785054b2e6a49805a0c/src/eval_robotwin.py#L66-L83)。oss2 的构建、任务生成和仿真运行只需相应的官方环境和数据，无需该历史依赖。
+## 本地可选模块
 
 四项基准的适配代码均保留在源码包内。以下两个适配器使用外部依赖。源码仅附任务选择参数、步数和摘要，未内置上游实现、分类表、Core 名单或资产。请从获准使用的本地副本生成所需清单，生成目录及对应构建产物仅供本地使用。Apache-2.0 不为这些第三方内容授予额外权利。
 

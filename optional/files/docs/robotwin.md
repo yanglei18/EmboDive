@@ -1,6 +1,6 @@
 # RoboTwin 2.0 · Core32 v2
 
-从 RoboTwin 官方 `_eval_step_limit.yml` 选择固定的 16 项，按历史顺序各使用 `demo_clean`、seed 0 和 1，共 32 回合。选择来源及对应历史贡献见[第三方声明](../THIRD_PARTY_NOTICES.md)。
+从 RoboTwin 官方 `_eval_step_limit.yml` 选择固定的 16 项，按历史顺序各使用 `demo_clean`、seed 0 和 1，共 32 回合。RoboTwin 环境和资产的许可说明见[第三方声明](../THIRD_PARTY_NOTICES.md)。
 
 | preset | 原始快照前缀 | 项目内历史成功数 | 策略 |
 |---|---|---:|---|

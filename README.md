@@ -21,8 +21,8 @@
 <p align="center">
   <a href="#video-demos"><b>Demos</b></a> &nbsp;·&nbsp;
   <a href="#how-it-works"><b>Method</b></a> &nbsp;·&nbsp;
-  <a href="#benchmarks"><b>Results</b></a> &nbsp;·&nbsp;
-  <a href="#quickstart"><b>Quickstart</b></a>
+  <a href="#quickstart"><b>Quickstart</b></a> &nbsp;·&nbsp;
+  <a href="#benchmark-setup"><b>Benchmarks</b></a>
 </p>
 
 **EmboDive** lets a robot begin reaching while a local model is still writing the plan. The gripper stays open until the controller validates the full plan. A short test lift checks whether the grasp will hold.
@@ -68,22 +68,9 @@ In [this recorded episode](https://yanglei18.github.io/EmboDive-Project/#experie
 
 [Step through the token stream ↗](https://yanglei18.github.io/EmboDive-Project/#streaming) · [Inspect the control loop ↗](https://yanglei18.github.io/EmboDive-Project/#method)
 
-## Benchmarks
-
-The [project page](https://yanglei18.github.io/EmboDive-Project/#results) shows the **highest observed success rate** among completed simulation batches for each benchmark. These are historical results. Read each row with its own task set and timing protocol.
-
-| Benchmark | Success | Full reply¹ | Control | GPU |
-|:--|--:|--:|--:|:--|
-| LIBERO-Base | **77.5%** · 31/40 | 484 ms | 19.93 Hz | H800 |
-| LIBERO-Pro | **70.0%** · 56/80 | 505 ms | 19.93 Hz | H800 |
-| LIBERO-Plus | **64.3%** · 36/56 | 777 ms | 18.57 Hz | A800 |
-| RoboTwin 2.0 | **78.1%** · 25/32 | 630 ms | 24.87 Hz | H800 |
-
-¹ Median latency per complete reply. Pro samples the development pool. RoboTwin retests **16 tasks** on the same two seeds used during development. [Download the measurements and protocols (CSV)](https://yanglei18.github.io/EmboDive-Project/EmboDive-results.csv)
+## Quickstart
 
 > **Source candidate · rt1 / oss2.** This build connects directly to the official LIBERO-Plus and RoboTwin environments. To compare it with frozen rt1, pair runs by task and seed.
-
-## Quickstart
 
 Use **Python 3.11** and Bash in the directory that contains `pyproject.toml`. This check installs the CLI and inspects one LIBERO-Pro task. It needs no GPU, model, simulator or benchmark download.
 

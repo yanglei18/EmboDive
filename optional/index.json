@@ -90,12 +90,12 @@
     },
     "README.md": {
       "input": "README.md",
-      "sha256": "0b94c0a0feef040747935efee22c4cc4e02ad6e4d4c36e56d8f98fdf0d931797",
+      "sha256": "4e74b01976e5603b97857e87d47724e3e6d34a72c03629ac7d776afdeb22cf4f",
       "requires": []
     },
     "THIRD_PARTY_NOTICES.md": {
       "input": "THIRD_PARTY_NOTICES.md",
-      "sha256": "a2a40fb9b808ea2603832961a73c5bbf8a3959d4abff09abafaeaab1b60b135c",
+      "sha256": "143862e8ba6226a94ec1792d94ce11768439a6427365961adaad5ea2429854eb",
       "requires": []
     },
     "configs/evaluation.yaml": {
@@ -117,7 +117,7 @@
     },
     "docs/robotwin.md": {
       "input": "optional/files/docs/robotwin.md",
-      "sha256": "07b9213eaee9a6f8ce120f0b226759e98a59d39d10c439b48005304975459fd7",
+      "sha256": "3110689dcfa3daf6115a299654fec4746292a350a320bbff5683681f3111e885",
       "requires": [
         "robotwin"
       ]
