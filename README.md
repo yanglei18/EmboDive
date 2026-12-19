@@ -1,5 +1,5 @@
 <h1 align="center">
-  <a href="https://yanglei18.github.io/EmboDive-Project/"><img src="docs/media/embodive-replay.gif" width="100%" alt="EmboDive: Turning a Locally Deployed VLM into a Real-Time Robot-Use Agent. A simulated arm reaches for a bowl, tests its grip and places it on a plate."></a>
+  <a href="https://yanglei18.github.io/EmboDive-Project/"><img src="docs/media/embodive-replay.gif" width="100%" alt="EmboDive: Turning a Locally Deployed MLLM into a Real-Time Robot-Use Agent. A simulated arm reaches for a bowl, tests its grip and places it on a plate."></a>
 </h1>
 
 <p align="center">
@@ -275,7 +275,7 @@ python -m pytest -q
 
 ```bibtex
 @misc{yang2026embodive,
-  title  = {{EmboDive: Turning a Locally Deployed VLM
+  title  = {{EmboDive: Turning a Locally Deployed MLLM
              into a Real-Time Robot-Use Agent}},
   author = {Yang, Lei and Yu, Haibao and Su, Jiangtao and
             Song, Ziying and Li, Zirui and Ren, Yangang and

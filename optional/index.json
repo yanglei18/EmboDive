@@ -90,7 +90,7 @@
     },
     "README.md": {
       "input": "README.md",
-      "sha256": "bcad6498ee62de69e481df7c7386ab9f4ce80812b6c9c66cf5403acd4d8c3260",
+      "sha256": "ed96cabed172f2339c4825e0316df9444be9527370518f2f8203a2b1c4caf411",
       "requires": []
     },
     "THIRD_PARTY_NOTICES.md": {
@@ -605,7 +605,7 @@
     },
     "README.zh-CN.md": {
       "input": "README.zh-CN.md",
-      "sha256": "f867dc27f58b19b1d4e4758ae06df1d3c0e289fba0f2595997e86f93616ecd15",
+      "sha256": "e85e367e6e901467b685c3f178d3e685aaf0c5f50357351f78eaa7d7157fdc11",
       "requires": []
     },
     "docs/media/brand.svg": {
@@ -615,12 +615,12 @@
     },
     "docs/media/embodive-replay.gif": {
       "input": "docs/media/embodive-replay.gif",
-      "sha256": "c7a04b9713a86d1deebadb6191356e2d5fef3adfe84ac3a580dc2863ca0947c2",
+      "sha256": "8729c8ad6a5fe35a619cd31f6f3b02a71fc325e093aff5381ad1a154afb80976",
       "requires": []
     },
     "docs/media/embodive.png": {
       "input": "docs/media/embodive.png",
-      "sha256": "b8092a4cc2a6b42b56003c9e7e6ff684e301bb880dc9264dbf2ebd33868401c2",
+      "sha256": "2428ace430f363968c4be7df3ea33b3b74ef5ee6b9eee6b500d1cc7aa7cee060",
       "requires": []
     },
     "docs/media/lift.gif": {
