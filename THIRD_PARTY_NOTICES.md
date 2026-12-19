@@ -1,6 +1,6 @@
 # EmboDive rt1 第三方归属与使用范围
 
-EmboDive 原创代码采用 [Apache-2.0](LICENSE)。第三方材料分别适用原条款。下列归属说明不代表上游项目、作者或机构为本实现或实验结果背书。
+EmboDive 原创代码采用 [MIT 许可证](LICENSE)。第三方材料分别适用原条款。下列归属说明不代表上游项目、作者或机构为本实现或实验结果背书。
 
 ## 随包的 LIBERO 元数据
 
@@ -11,7 +11,7 @@ EmboDive 原创代码采用 [Apache-2.0](LICENSE)。第三方材料分别适用�
 
 ## 本地可选模块
 
-四项基准的适配代码均保留在源码包内。以下两个适配器使用外部依赖。源码仅附任务选择参数、步数和摘要，未内置上游实现、分类表、Core 名单或资产。请从获准使用的本地副本生成所需清单，生成目录及对应构建产物仅供本地使用。Apache-2.0 不为这些第三方内容授予额外权利。
+四项基准的适配代码均保留在源码包内。以下两个适配器使用外部依赖。源码仅附任务选择参数、步数和摘要，未内置上游实现、分类表、Core 名单或资产。请从获准使用的本地副本生成所需清单，生成目录及对应构建产物仅供本地使用。本项目的 MIT 许可证不为这些第三方内容授予额外权利。
 
 - [LIBERO-Plus](https://github.com/sylvestf/LIBERO-plus/tree/4976dc30028e805ff8094b55501d532c48fec182) 由 Senyu Fei 等提供扰动、任务与[分类表](https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/libero/libero/benchmark/task_classification.json)。[Sylvest 数据卡](https://huggingface.co/datasets/Sylvest/LIBERO-plus/blob/dd2bd61b7d9a6fef1abc52d606e983b41886a149/README.md) 标注 MIT。GitHub 代码及分类表的许可仍待确认。Plus 通过官方套件和 OffScreenRenderEnv 加载任务、摄像机、扰动和原生判定。
 - [RoboTwin 2.0](https://github.com/RoboTwin-Platform/RoboTwin/blob/ea8b21121ebb3cd201ff5b3fe361944ac94eda3f/LICENSE) 由 Tianxing Chen 等提供双臂仿真、任务语言、动作预算和原生评分。代码为 MIT，[TianxingChen 数据卡](https://huggingface.co/datasets/TianxingChen/RoboTwin2.0/blob/c15cc97be71e35244b6605d2d84c187f8565cc4d/README.md) 标注 MIT。单项模型与素材的再分发权限未逐项审查。V2 从官方 50 项步数表按历史索引恢复 16 项任务，直接访问官方环境、关节接口和成功判定。双臂运动学读取官方 URDF，沿用 rt1 指尖标定、工作范围和求解参数。

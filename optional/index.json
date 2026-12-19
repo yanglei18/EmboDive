@@ -1,6 +1,6 @@
 {
   "version": "0.1.0.dev2+rt1.oss2",
-  "project": "[build-system]\nrequires = [\"setuptools==79.0.1\"]\nbuild-backend = \"setuptools.build_meta\"\n\n[project]\nname = \"embodive\"\nversion = \"@VERSION@\"\ndescription = \"EmboDive shared decision core for LIBERO and RoboTwin (development candidate)\"\nreadme = \"README.md\"\nlicense = \"Apache-2.0 AND CC-BY-4.0\"\nclassifiers = [\"Private :: Do Not Upload\"]\nlicense-files = [\"LICENSE\", \"NOTICE\", \"THIRD_PARTY_NOTICES.md\", \"LICENSES/CC-BY-4.0.txt\"]\nrequires-python = \">=3.10,<3.12\"\ndependencies = [\n    \"numpy==1.26.4\",\n    \"scipy>=1.13.1,<=1.15.3\",\n    \"opencv-python==4.10.0.84\",\n    \"PyYAML>=6.0,<7\",\n]\n\n[project.optional-dependencies]\nsim = [\n    \"scipy==1.13.1\",\n    \"mujoco==3.2.7\",\n    \"robosuite==1.4.1\",\n    \"numba==0.60.0\",\n    \"bddl==1.0.1\",\n    \"gym==0.25.2\",\n    \"PyOpenGL>=3.1.6,<=4.0.0\",\n    \"matplotlib>=3.7,<3.12\",\n    \"cloudpickle>=2,<4\",\n    \"easydict>=1.9,<2\",\n    \"future==1.0.0\",\n    \"setuptools>=70.1,<81\",\n]\nplus = [\n    \"Wand>=0.6,<0.8\",\n    \"scikit-image>=0.22,<0.26\",\n    \"h5py>=3.9,<4\",\n]\nrobotwin = [\n    \"scipy==1.15.3\",\n    \"mplib==0.2.1\",\n    \"sapien==3.0.0b1\",\n    \"transforms3d==0.4.2\",\n    \"trimesh==4.4.3\",\n    \"toppra==0.6.3\",\n    \"gymnasium==0.29.1\",\n]\ntest = [\"pytest>=8,<10\"]\n\n[project.scripts]\nembodive-run = \"embodive.runner:main\"\nembodive-evaluate = \"embodive.evaluation:main\"\n\n[tool.setuptools.packages.find]\ninclude = [\"embodive\", \"embodive.*\"]\n\n[tool.setuptools.package-data]\n\"embodive.benchmarks\" = [\"*.json\"]\n\"embodive.adapters.libero\" = [\"*.json\"]\n\"embodive.adapters.libero_plus\" = [\"*.json\"]\n\"embodive.adapters.robotwin\" = [\"*.json\"]\n\"embodive.extensions\" = [\"v_*/*.json\", \"v_*/*.py\"]\n\n[tool.pytest.ini_options]\ntestpaths = [\"tests\"]\naddopts = \"-p no:cacheprovider\"\n",
+  "project": "[build-system]\nrequires = [\"setuptools==79.0.1\"]\nbuild-backend = \"setuptools.build_meta\"\n\n[project]\nname = \"embodive\"\nversion = \"@VERSION@\"\ndescription = \"EmboDive shared decision core for LIBERO and RoboTwin (development candidate)\"\nreadme = \"README.md\"\nlicense = \"MIT AND CC-BY-4.0\"\nclassifiers = [\"Private :: Do Not Upload\"]\nlicense-files = [\"LICENSE\", \"NOTICE\", \"THIRD_PARTY_NOTICES.md\", \"LICENSES/CC-BY-4.0.txt\"]\nrequires-python = \">=3.10,<3.12\"\ndependencies = [\n    \"numpy==1.26.4\",\n    \"scipy>=1.13.1,<=1.15.3\",\n    \"opencv-python==4.10.0.84\",\n    \"PyYAML>=6.0,<7\",\n]\n\n[project.optional-dependencies]\nsim = [\n    \"scipy==1.13.1\",\n    \"mujoco==3.2.7\",\n    \"robosuite==1.4.1\",\n    \"numba==0.60.0\",\n    \"bddl==1.0.1\",\n    \"gym==0.25.2\",\n    \"PyOpenGL>=3.1.6,<=4.0.0\",\n    \"matplotlib>=3.7,<3.12\",\n    \"cloudpickle>=2,<4\",\n    \"easydict>=1.9,<2\",\n    \"future==1.0.0\",\n    \"setuptools>=70.1,<81\",\n]\nplus = [\n    \"Wand>=0.6,<0.8\",\n    \"scikit-image>=0.22,<0.26\",\n    \"h5py>=3.9,<4\",\n]\nrobotwin = [\n    \"scipy==1.15.3\",\n    \"mplib==0.2.1\",\n    \"sapien==3.0.0b1\",\n    \"transforms3d==0.4.2\",\n    \"trimesh==4.4.3\",\n    \"toppra==0.6.3\",\n    \"gymnasium==0.29.1\",\n]\ntest = [\"pytest>=8,<10\"]\n\n[project.scripts]\nembodive-run = \"embodive.runner:main\"\nembodive-evaluate = \"embodive.evaluation:main\"\n\n[tool.setuptools.packages.find]\ninclude = [\"embodive\", \"embodive.*\"]\n\n[tool.setuptools.package-data]\n\"embodive.benchmarks\" = [\"*.json\"]\n\"embodive.adapters.libero\" = [\"*.json\"]\n\"embodive.adapters.libero_plus\" = [\"*.json\"]\n\"embodive.adapters.robotwin\" = [\"*.json\"]\n\"embodive.extensions\" = [\"v_*/*.json\", \"v_*/*.py\"]\n\n[tool.pytest.ini_options]\ntestpaths = [\"tests\"]\naddopts = \"-p no:cacheprovider\"\n",
   "catalog": {
     "libero": {
       "standard40": {
@@ -75,7 +75,7 @@
     },
     "LICENSE": {
       "input": "LICENSE",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "sha256": "5cf6a14ce780c8398c271a22317f264ede051e9cb96089f64d60be8009f5f418",
       "requires": []
     },
     "LICENSES/CC-BY-4.0.txt": {
@@ -85,17 +85,17 @@
     },
     "NOTICE": {
       "input": "NOTICE",
-      "sha256": "16b93f2b74ad2cc9828c4770cb6d71243ecd779c84393f7b450393e927b89d25",
+      "sha256": "1c8573dc98e1a741b63fa00127e3a470d40125164a9904190427bef65972a5f2",
       "requires": []
     },
     "README.md": {
       "input": "README.md",
-      "sha256": "4e74b01976e5603b97857e87d47724e3e6d34a72c03629ac7d776afdeb22cf4f",
+      "sha256": "bcad6498ee62de69e481df7c7386ab9f4ce80812b6c9c66cf5403acd4d8c3260",
       "requires": []
     },
     "THIRD_PARTY_NOTICES.md": {
       "input": "THIRD_PARTY_NOTICES.md",
-      "sha256": "143862e8ba6226a94ec1792d94ce11768439a6427365961adaad5ea2429854eb",
+      "sha256": "9e702e3bacfd6c87b4f77b394cacbf4e2217417b792288b11434d4dbfdd4ab0c",
       "requires": []
     },
     "configs/evaluation.yaml": {
@@ -605,7 +605,7 @@
     },
     "README.zh-CN.md": {
       "input": "README.zh-CN.md",
-      "sha256": "9c82014d9d20590e6b18962d5347b8c8242a80af01f7f559dd37686887d9c096",
+      "sha256": "f867dc27f58b19b1d4e4758ae06df1d3c0e289fba0f2595997e86f93616ecd15",
       "requires": []
     },
     "docs/media/brand.svg": {

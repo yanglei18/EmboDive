@@ -17,7 +17,7 @@ LOCAL_ONLY = """# 本地生成目录 · Local use only
 
 LicenseRef-Local-Benchmark-Data marks locally generated third-party metadata.
 It grants no license to these materials. Their source terms still apply.
-EmboDive original code remains licensed under Apache-2.0.
+EmboDive's original code remains licensed under the MIT License.
 """
 
 

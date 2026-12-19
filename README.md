@@ -286,8 +286,8 @@ python -m pytest -q
 }
 ```
 
-## License and attribution
+## License
 
-EmboDive original code is licensed under [Apache-2.0](LICENSE). LIBERO dataset material retains [CC BY 4.0](LICENSES/CC-BY-4.0.txt). The package expression `Apache-2.0 AND CC-BY-4.0` reflects these distinct components. External assets, models and locally generated third-party metadata remain subject to their respective terms. See [NOTICE](NOTICE) and [third-party credits](THIRD_PARTY_NOTICES.md).
+This project is licensed under the [MIT License](LICENSE).
 
 [Project page](https://yanglei18.github.io/EmboDive-Project/) · [Static cover](docs/media/embodive.png) · [Chinese README](README.zh-CN.md) · [Back to demos](#video-demos)

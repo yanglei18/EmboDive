@@ -242,6 +242,6 @@ python -m pytest -q
 }
 ```
 
-## 许可与归属
+## 许可证
 
-EmboDive 原创代码采用 [Apache-2.0](LICENSE)。LIBERO 数据内容沿用 [CC BY 4.0](LICENSES/CC-BY-4.0.txt)。包元数据中的 `Apache-2.0 AND CC-BY-4.0` 分别对应这些内容。外部资产、模型与本地生成的第三方元数据适用各自条款，详见 [NOTICE](NOTICE) 和[第三方贡献声明](THIRD_PARTY_NOTICES.md)。
+本项目采用 [MIT 许可证](LICENSE)。

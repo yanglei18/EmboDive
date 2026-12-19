@@ -7,7 +7,7 @@ name = "embodive"
 version = "0.1.0.dev2+rt1.oss2.libero"
 description = "EmboDive shared decision core for LIBERO (development candidate)"
 readme = "README.md"
-license = "Apache-2.0 AND CC-BY-4.0"
+license = "MIT AND CC-BY-4.0"
 classifiers = ["Private :: Do Not Upload"]
 license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md", "LICENSES/CC-BY-4.0.txt"]
 requires-python = ">=3.10,<3.12"
